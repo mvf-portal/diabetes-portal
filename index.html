@@ -2409,7 +2409,7 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "30. Nov. 2026, 05:01 Uhr";
+const SNAP_DATE = "30. Nov. 2026, 05:26 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
@@ -2457,20 +2457,29 @@ const STUDIES = [
     result:"Time in Range unterschied sich nicht zwischen Gruppen (58±41% vs. 52±34%; p=0,99). Allerdings führte Dosisreduktion zu längerer Ausbelastung (37,1±17,5 vs. 30,1±14,8 min; p=0,03) und weniger Sicherheitsstops (4 vs. 10; p=0,03). Autoren schlussfolgern: Routinemäßige Insulin-Reduktion nicht gerechtfertigt.",
     transfer:"Österreich, vergleichbar deutsches System bei Insulinpumpen und CGM"
   },
+  {
+    journal:"Diabetes Obes Metab", year:"2026", pmid:"43098770",
+    author:"Elbahloul MA et al.", pubdate:"26.11.2026",
+    added:"26.11.2026",
+    title:"Retatrutide senkt Gewicht um 10,77 kg und HbA1c um 1,03%-Punkte",
+    sum:"Metaanalyse von 5 randomisierten kontrollierten Studien mit 2323 Teilnehmern zur Wirksamkeit und Sicherheit des GIP/GLP-1/Glukagon-Rezeptoragonisten Retatrutide bei Typ-2-Diabetes und Übergewicht.",
+    result:"Retatrutide reduzierte das Körpergewicht um durchschnittlich 10,77 kg (95% CI -14,56 bis -6,98), HbA1c um 1,03%-Punkte (95% CI -1,17 bis -0,89) und Taillenumfang um 8,20 cm. Gastrointestinale Nebenwirkungen (Übelkeit, Erbrechen, Diarrhö, Obstipation) waren erhöht, schwerwiegende Nebenwirkungen vergleichbar mit Placebo.",
+    transfer:"USA, Metaanalyse internationaler Studien; Effektivität unabhängig von Gesundheitssystem übertragbar."
+  },
 ];
 // === STUDIES-BLOCK-ENDE ===
 
 // Offene Foerderausschreibungen zum Thema — taeglich von scripts/radar_hinweis.py
 // === RADAR-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const RADAR_STAND = "26.11.2026";
+const RADAR_STAND = "30.11.2026";
 const RADAR_URL = "https://wissen.m-vf.de/ausschreibungen.html#diabetes";
 const RADAR_EIGENES = 14;
 const RADAR_ZUHAUSE = false;
-const RADAR_FRISTEN = [["2026-12-31"], ["2027-01-20"], ["2027-01-07", "2027-02-11"], [], [], [], [], [], [], [], [], ["2026-12-31", "2027-01-07", "2027-01-26", "2027-01-26", "2027-05-07"], ["2027-01-07", "2027-01-07", "2027-01-07", "2027-01-25", "2027-01-11", "2027-02-11", "2027-01-07", "2027-01-07"], [], [], [], [], ["2026-12-14", "2026-12-02", "2027-01-07"], [], ["2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08"]];
+const RADAR_FRISTEN = [["2026-12-31", "2026-12-11"], ["2027-01-20"], ["2027-01-07", "2027-02-11"], [], [], [], [], [], ["2027-01-08"], [], [], ["2027-01-07", "2027-01-26", "2027-01-26"], ["2027-01-07", "2027-01-11", "2027-01-07", "2027-01-07", "2027-01-25", "2027-02-11", "2027-01-07", "2027-01-07"], [], [], [], [], ["2026-12-14", "2026-12-02", "2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08"], [], ["2027-01-11", "2027-01-08", "2027-01-08", "2027-02-26"]];
 // === RADAR-BLOCK-ENDE ===
 
 // === ZULASSUNG-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const ZUL_STAND = "29.11.2026";
+const ZUL_STAND = "30.11.2026";
 const ZUL_EIGENE = 11;
 const ZUL_GUTACHTEN = 5;
 const ZUL_ZULASSUNG = 2;
