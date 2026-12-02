@@ -2410,7 +2410,7 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "2. Dez. 2026, 03:17 Uhr";
+const SNAP_DATE = "2. Dez. 2026, 05:26 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
@@ -2423,15 +2423,6 @@ const STUDIES = [
     transfer:"Schweden, Nationale Diabetes-Registerdaten, vergleichbare Sozialversicherungsstruktur"
   },
   {
-    journal:"Ann Intern Med", year:"2026", pmid:"43112592",
-    author:"Martens TW et al.", pubdate:"01.12.2026",
-    added:"30.11.2026",
-    title:"CGM senkt HbA1c um 0,33% mehr als Blutzuckermessung",
-    sum:"Pragmatische Cluster-randomisierte Studie in 50 US-amerikanischen Hausarztpraxen, die CGM gegen Blutzuckerselbstmessung bei insulinbehandeltem Typ-2-Diabetes über 12 Monate verglich.",
-    result:"CGM führte zu einer HbA1c-Reduktion von 0,80 Prozentpunkten, Blutzuckermessung zu 0,47 Prozentpunkten; die adjustierte Differenz betrug 0,33 Prozentpunkte (95%-KI 0,59–0,07; p&lt;0,05) zugunsten von CGM. Die Diabetes Distress Scale unterschied sich nicht signifikant. Die Ergebnisse sprechen für CGM als komponente der Primärversorgung, auch wenn der absolute Zusatznutzen bescheiden ist.",
-    transfer:"USA-Versorgungssystem, Primärversorgung mit unterschiedlicher Ressourcenausstattung als Deutschland"
-  },
-  {
     journal:"Diabetes Care", year:"2026", pmid:"43118235",
     author:"Morrison D et al.", pubdate:"01.12.2026",
     added:"01.12.2026",
@@ -2439,6 +2430,15 @@ const STUDIES = [
     sum:"Randomisierte Cross-over-Studie bei 31 Erwachsenen mit Typ-1-Diabetes und automatisiertem Insulinabgabesystem (MiniMed 780G), die 0,5 g/kg Molkenproteinisloat 30 Minuten vor 60-minütiger moderater Belastung mit Placebovergleich untersuchte.",
     result:"Bei Belastung mit hohem Insulin-on-board (ExHighIOB) betrug die Hypoglykämieinzidenz mit Whey Protein 10% (2 von 20) versus 68% mit Kontrolle (15 von 22; p&lt;0,001). Bei nierigem Insulin-on-board war der Unterschied numerisch zugunsten des Proteins (3% vs. 19%; p=0,251). Der Blutzuckerabfall während Belastung war mit Protein signifikant kleiner (–0,40 vs. –2,00 mmol/L; p=0,001). Whey-Protein erhöhte Plasma-Glukagon um etwa das Fünffache. Der Befund hat praktische Relevanz für Hypoglykämieprävention beim Sport.",
     transfer:"Internationale Studie mit vergleichbarem Insulinpumpensystem, universelle Sportempfehlung"
+  },
+  {
+    journal:"Ann Intern Med", year:"2026", pmid:"43112592",
+    author:"Martens TW et al.", pubdate:"01.12.2026",
+    added:"30.11.2026",
+    title:"CGM senkt HbA1c um 0,33% mehr als Blutzuckermessung",
+    sum:"Pragmatische Cluster-randomisierte Studie in 50 US-amerikanischen Hausarztpraxen, die CGM gegen Blutzuckerselbstmessung bei insulinbehandeltem Typ-2-Diabetes über 12 Monate verglich.",
+    result:"CGM führte zu einer HbA1c-Reduktion von 0,80 Prozentpunkten, Blutzuckermessung zu 0,47 Prozentpunkten; die adjustierte Differenz betrug 0,33 Prozentpunkte (95%-KI 0,59–0,07; p&lt;0,05) zugunsten von CGM. Die Diabetes Distress Scale unterschied sich nicht signifikant. Die Ergebnisse sprechen für CGM als komponente der Primärversorgung, auch wenn der absolute Zusatznutzen bescheiden ist.",
+    transfer:"USA-Versorgungssystem, Primärversorgung mit unterschiedlicher Ressourcenausstattung als Deutschland"
   },
   {
     journal:"Diabet Med", year:"2026", pmid:"43108643",
@@ -2458,6 +2458,15 @@ const STUDIES = [
     result:"In multivariablen Analysen waren höheres Selbstwertgefühl (β=0,39; p&lt;0,001) und Selbstwirksamkeit (β=0,11; p=0,037) mit größerem Glück verbunden, während größere Einsamkeit (β=–0,25; p&lt;0,001) und Diabetes Distress (β=–0,15; p=0,004) damit verbunden waren. Für WHO-5-Well-Being-Index waren höhere Selbstwirksamkeit (β=0,21; p&lt;0,001), größere Einsamkeit (β=–0,33; p&lt;0,001) und depressive Symptome (β=–0,28; p&lt;0,001) signifikant. Die glykämische Kontrolle (HbA1c) war mit keinem Outcome unabhängig verbunden. Psychologische Ressourcen und soziale Verbundenheit sind zentral für Lebensqualität, unabhängig vom Blutzuckerspiegel.",
     transfer:"Japan, universelle psychosoziale Faktoren in der Person-zentrierten Diabetesversorgung"
   },
+  {
+    journal:"Diabetes Obes Metab", year:"2026", pmid:"43114929",
+    author:"Chen M et al.", pubdate:"30.11.2026",
+    added:"01.12.2026",
+    title:"Muskel-Fett-Verhältnis bei Prädiabetes: höhere Quoten senken Insulinresistenz dauerhaft",
+    sum:"Sekundäranalyse des Daqing-DPS-II-Lebensstil-Interventionstrials: 1.590 Personen im Screening, 1.451 in der Nachverfolgung über 1 Jahr; Muskel-Fett-Verhältnis wurde mittels Bioimpedanzanalyse, Glukose und Insulin via oGTT gemessen.",
+    result:"Höhere Muskel-Fett-Quoten waren baseline mit niedrigeren HOMA-IR, HOMA-β und Stumvoll-Indizes sowie höheren Matsuda- und Disposition-Indizes assoziiert (alle p&lt;0,001). Nach 1 Jahr gingen Erhöhungen aller Quoten mit Reduktionen von HOMA-IR, HOMA-β und Stumvoll-Indizes sowie Verbesserungen des Matsuda-Index einher (p&lt;0,05). Besonders Unterschenkel- und appendikuläre Quoten behielten ihre Assoziationen nach BMI-Anpassung.",
+    transfer:"China; randomisiert kontrolliertes Design mit klaren Endpunkten der Insulinsensitivität."
+  },
 ];
 // === STUDIES-BLOCK-ENDE ===
 
@@ -2471,7 +2480,7 @@ const RADAR_FRISTEN = [["2026-12-31", "2026-12-11"], ["2027-01-20"], ["2027-01-0
 // === RADAR-BLOCK-ENDE ===
 
 // === ZULASSUNG-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const ZUL_STAND = "01.12.2026";
+const ZUL_STAND = "02.12.2026";
 const ZUL_EIGENE = 11;
 const ZUL_GUTACHTEN = 5;
 const ZUL_ZULASSUNG = 2;
