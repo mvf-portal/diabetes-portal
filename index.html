@@ -2410,71 +2410,62 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "5. Dez. 2026, 05:01 Uhr";
+const SNAP_DATE = "6. Dez. 2026, 05:01 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"Diabetes Care", year:"2026", pmid:"43137591",
-    author:"Li X et al.", pubdate:"04.12.2026",
+    journal:"Diabetes Technol Ther", year:"2026", pmid:"43140340",
+    author:"Dominguez-Menendez G et al.", pubdate:"05.12.2026",
+    added:"05.12.2026",
+    title:"HbA1c-Verläufe nach Typ-1-Diabetes-Diagnose: Frühe Pumpentherapie assoziiert mit besseren Trajektorien",
+    sum:"Trajektorienanalyse der HbA1c-Entwicklung in den ersten fünfeinhalb Jahren nach Typ-1-Diabetes-Diagnose in zwei nordamerikanischen Pädiatrie-Registern mit insgesamt 1572 Kindern und Jugendlichen.",
+    result:"Fünf ähnliche Trajektorien wurden in beiden Registern identifiziert; die Mehrheit (42–40%) folgte einer stabilen mittleren Trajektorie, die kleinsten Gruppen verschlechterten sich (je 15%). Weibliches Geschlecht, höheres Alter bei Diagnose und Schwarz-Sein waren mit Verschlechterung assoziiert. Die frühe Einführung von Insulinpumptherapie im ersten Jahr nach Diagnose (23,0% innerhalb von 6 Monaten, 45,2% innerhalb von 12 Monaten) war signifikant mit stabilen oder verbesserten Trajektorien assoziiert.",
+    transfer:"Kanada und USA, aber Kohorten-Muster vergleichbar mit europäischen Registern und deutschem Behandlungskontakt."
+  },
+  {
+    journal:"Prim Care Diabetes", year:"2026", pmid:"43139667",
+    author:"Papazachariou A et al.", pubdate:"04.12.2026",
     added:"04.12.2026",
-    title:"Bauchfett-Lipid-Profil sagt Diabetes-Risiko voraus und erklärt unterschiedliche Diät-Effekte",
-    sum:"Chinesische Kohortenstudie (N=844 mit 6-Jahres-Follow-up, N=771 diabetesfrei) kombiniert mit 6-Monats-Ernährungsintervention (N=169, Mittelmeer- vs. Jiangnan- vs. Kontrolldiet): Lipidomik-basierte Bestimmung eines Bauchfett-bezogenen Lipid-Scores (CFLS) zur Risikostratifizierung.",
-    result:"18-Lipid-CFLS korrelierte mit Truncus-Fett (r=0,35), 12-Lipid-Score mit viszeralem MRT-Fett (r=0,28, beide p&lt;0,001). Höhere Baseline-CFLS assoziiert mit höherem 6-Jahres-Diabetes-Risiko: Risikoverhältnis 2,28 (Extremquartile, p-Trend&lt;0,001), unabhängig von Truncus-Fett, BMI oder Triglyceriden. CFLS mediiert 37,1 % der Assoziation zwischen Truncus-Fett und HOMA-IR-Verschlechterung. In der Intervention: Höhere CFLS assoziiert mit kleineren HOMA-IR-Reduktionen in Kontrolle und Jiangnan-Gruppe, aber nicht in Mittelmeer-Gruppe (p-Interaktion=0,029).",
-    transfer:"China (Lipidomik-Kohortendaten, Interventionsstudie); Mechanismus-/Phänotyp-Ansatz grundlegend interessant, aber klinische Verfügbarkeit von Lipidomik-Tests in Deutschland limitiert."
+    title:"Nüchternglukose und METS-IR verbessern 20-Jahres-Herzrisiko-Vorhersage über bisherige Scores hinaus",
+    sum:"Prospektive Kohortenstudie (n=1796 Erwachsene ohne Diabetes oder kardiovaskuläre Erkrankung) zur inkrementellen Vorhersagekraft von nüchtern-Glukose und vier Insulinresistenz-Markern für kardiovaskuläre Ereignisse über 20 Jahre.",
+    result:"Nüchternglukose (IFG) war unabhängig mit KV-Ereignissen assoziiert (HR 1,22, 95%-KI 1,001–1,48; p=0,049), verbesserte aber die Diskrimination nicht signifikant (ΔAUC 0,005; p=0,105). Triglyzerid-Glukose-Index (TyG) und METS-IR zeigten die größten Verbesserungen der Modellfit (χ²=84,77 und 53,33; p&lt;0,001) und Diskrimination (ΔAUC 0,027 und 0,024; p&lt;0,05). METS-IR verbesserte sowohl Net Reclassification Improvement als auch Integrated Discrimination Improvement signifikant.",
+    transfer:"Griechenland, europäische Präventionsstrategie, Risikogruppenerkennung direkt übertragbar."
   },
   {
-    journal:"Diabetologia", year:"2026", pmid:"43130621",
-    author:"Jafar A et al.", pubdate:"03.12.2026",
-    added:"03.12.2026",
-    title:"SGLT2-Hemmer versus GLP-1 bei Typ-1-Diabetes: unterschiedliche Effekte auf präprandiale und postprandiale Glukose",
-    sum:"Post-hoc-Analyse zweier randomisierter kanadischer Crossover-Studien zum Vergleich von Empagliflozin und Semaglutid als Zusatz zu automierter Insulinabgabe bei Typ-1-Diabetes: Auswertung von 3283 Mahlzeiten.",
-    result:"Empagliflozin reduzierte präprandiale Glukose um 0,9 mmol/l (p=0,0029), aber nicht postprandiale Ausschläge (p=0,81). Semaglutid reduzierte Kohlenhydrataufnahme um 7 g (p&lt;0,001), Glukoseausschlag um 0,6 mmol/l (p=0,0017) und 4-h-AUC um 2,4 mmol/l·h (p=0,0014), aber nicht präprandiale Glukose (p=0,38). Beider Insulinbedarf sank (Empagliflozin –1,1 U, Semaglutid –3,0 U; beide p&lt;0,001).",
-    transfer:"Kanada (McGill Health Centre), RCT-Daten; unterschiedliche Mechanismen klären physiologische Rollen; Closed-Loop-Kontext ist noch nicht deutscher Standard."
-  },
-  {
-    journal:"Diabetes Obes Metab", year:"2026", pmid:"43128146",
-    author:"Tong X et al.", pubdate:"03.12.2026",
-    added:"03.12.2026",
-    title:"Kontinuität der ärztlichen Betreuung schützt vor dialysepflichtiger Nierenerkrankung bei Typ-2-Diabetes",
-    sum:"Chinesische Kohortenstudie (Shanghai Suburban Adult Cohort, elektronische Gesundheitsakten) zur Assoziation zwischen Kontinuität der Versorgung (CoC, 2016–2019 erfasst) und Neuauftreten von CKD (2020–2024 identifiziert) bei 3051 Typ-2-Diabetikern.",
-    result:"698 Patienten (22,9 %) entwickelten CKD während 5-Jahres-Nachbeobachtung. Höhere CoC war durchgehend mit niedrigerem CKD-Risiko assoziiert: adjustierte Subdistribution-Hazard-Ratios pro 0,1-Einheit Anstieg lagen zwischen 0,933–0,951 (Usual Provider of Care), 0,941–0,955 (Continuity of Care Index) und 0,933–0,943 (Sequential Continuity); 1-Jahres-Lookback-Fenster ausreichend für Vorhersage.",
-    transfer:"China (Versicherungsregister + EHR); versorgungsbasierter Endpunkt transferierbar, aber Versorgungsstrukturen unterscheiden sich grundlegend von Deutschland."
-  },
-  {
-    journal:"Diabet Med", year:"2026", pmid:"43133094",
-    author:"Smith NDW et al.", pubdate:"03.12.2026",
-    added:"03.12.2026",
-    title:"Telemedizin-Intervention stärkt Resilienz von Familien im ersten Jahr nach Typ-1-Diabetes-Diagnose",
-    sum:"US-amerikanische Feasibility-Studie zu Triple T, einer präventiven Intervention für Familien mit neu diagnostiziertem Typ-1-Diabetes: 20 psychoeduaktive Videos + 6 Telehealth-Visits mit Psychologen (Monate 1, 2, 3, 6, 9, 12 postdiagnose); Bewertung von Machbarkeit, Akzeptanz und psychosozialer Adaptation.",
-    result:"Alle teilnehmenden Familien würden die Intervention weiterempfehlen. Familien zeigten adaptive Reaktionen auf das Diabetes-Management über das erste Jahresjahr hinweg. Intervention war machbar und akzeptabel; Ergebnisse wiesen auf verbesserte Bewältigung hin.",
-    transfer:"USA, spezialisierte pädiatrische Psychologie-Versorgung; Modell transferierbar auf Ressourcen-Settings mit Telehealth, aber intensive spezialisierte Personalausstattung nicht deutschlandweit Standard."
-  },
-  {
-    journal:"Diabetes Res Clin Pract", year:"2026", pmid:"43126253",
-    author:"Huang TS et al.", pubdate:"02.12.2026",
+    journal:"Diabetes Obes Metab", year:"2026", pmid:"43122327",
+    author:"Pico ML et al.", pubdate:"02.12.2026",
     added:"02.12.2026",
-    title:"Tirzepatid senkt Nierenversagen und Sterblichkeit stärker als GLP-1-Agonisten bei Diabetes und CKD",
-    sum:"Vergleichende Effektivitätsstudie aus Taiwan: Bei Patienten mit Typ-2-Diabetes und chronischer Nierenkrankheit (CKD) wurde das Ergebnis nach Tirzepatid (Dual-GIP/GLP-1-Agonist) versus GLP-1-Rezeptoragonisten über 2021–2024 untersucht.",
-    result:"Nach Propensity-Score-Matching (je 9847 Patienten pro Gruppe): Tirzepatid reduzierte Major Adverse Kidney Events (MAKE) mit Hazard Ratio 0,76 (95%-KI 0,69–0,83), Nierenereignisse HR 0,86 (0,76–0,97), Gesamtsterblichkeit HR 0,69 (0,62–0,77) und die Kombination aus Major Adverse Cardiovascular Events und Sterblichkeit HR 0,88 (0,82–0,94) – alle Unterschiede statistisch signifikant (p&lt;0,05).",
-    transfer:"Taiwan, Versicherungs-Registerdaten; Ergebnisse hartendpunktbasiert, aber internationale Übertragbarkeit bei CKD-Patienten prüfbedürftig."
+    title:"Familienintervention bei Gestationsdiabetes-Partnern: Keine signifikante Verbesserung von Risikofaktoren",
+    sum:"Sekundäranalyse der Face-it RCT (n=194 Partner, 98% männlich) zur Wirkung einer dreimoduligen familienbasierten Gesundheitsförderung auf kardio-metabolische Risikofaktoren bei Partnern von Frauen mit rezenter Gestationsdiabetes über ein Jahr.",
+    result:"Keine signifikanten Unterschiede zwischen Interventions- (n=131) und Kontrollgruppe (n=63) bei BMI, Taillenumfang, Nüchternglukose, Cholesterin, LDL, Hypertonie-Schwelle, Ernährungsqualität (DQS-2017) oder körperliche Aktivität (IPAQ-SF). Ausgangswerte: Median BMI 27,0 kg/m² (IQR 25,0–30,5), 73,7% Übergewicht/Adipositas, 54% Stadium-1-Hypertonie. 15% Attrition (ausgeglichen).",
+    transfer:"Dänemark, Prävention strukturierter als in Deutschland, aber Interventions-Ineffektivität warnt vor unbewiesenen Familienansätzen."
   },
   {
-    journal:"Acta Diabetol", year:"2026", pmid:"43111553",
-    author:"Sánchez-García D et al.", pubdate:"30.11.2026",
+    journal:"Diabetologia", year:"2026", pmid:"43123309",
+    author:"Kelly SS et al.", pubdate:"02.12.2026",
+    added:"02.12.2026",
+    title:"Einzelinsel-Proteomik zeigt ECM-Remodeling und Betazell-Dys­funktion als entkoppelte Trajektorien in präsymptomatischem Typ-1-Diabetes",
+    sum:"Proteomische Analyse von 439 individuellen Pankreasinseln aus drei mehrfach-autoantikörper-positiven und drei nicht-diabetischen Spendern zur Auflösung früher pathogener Ereignisse und zellulärer Prozesse vor symptomatischem Typ-1-Diabetes.",
+    result:"Unüberwachtes Clustering definierte zwei molekulare Signaturen: Islet Immune Response Signature (IIRS) und Beta Cell Profile (BCP). Extrazellulär-Matrix-Remodeling und mRNA-Verarbeitung waren eng mit progressiver Immunaktivierung assoziiert. Hyaluronsäure-Metabolismus war eng mit Immunaktivierung verknüpft; Stabilisierer (ITIH5) korrelierten positiv mit IIRS in nicht-diabetischen (r=0,37), aber nicht in mAAb+-Spendern (r=−0,07). Lysosomal-abbauende Enzyme (HEXA, HEXB) zeigten positive Korrelation mit IIRS nur in der mAAb+-Gruppe (r=0,50). IIRS und BCP korrelierten schwach (r=0,13), was auf entkoppelte oder phasenverschobene Trajektorien hindeutet.",
+    transfer:"USA-Grundlagenarbeit (nPOD), aber Mechanismus-Erkenntnisse für Prävention und frühe Intervention universal relevant."
+  },
+  {
+    journal:"Acta Diabetol", year:"2026", pmid:"43111554",
+    author:"Eisa N", pubdate:"30.11.2026",
     added:"30.11.2026",
-    title:"Steno-Risikomodell bessert Vorhersage von Gefäßschäden bei Typ-1-Diabetes",
-    sum:"Mexikanische Querschnittsstudie zum Vergleich zweier kardiovaskulärer Risikostratifizierungssysteme (ST1RE vs. ESC 2019) bei Typ-1-Diabetikern mit Bildgebung (Carotis-Ultraschall, Koronarkalk-Score).",
-    result:"53 Erwachsene (Mittelalter 37 Jahre, Diabetesdauer 23,8 Jahre); bildgebungsdefinierte Gefäßschäden bei 77,4 %. ST1RE zeigte bessere Diskriminierung für Koronarkalk (AUC 0,852), Carotis-Intima-Media-Dicke (AUC 0,705) und Gesamtschaden (AUC 0,741) als ESC 2019. Unabhängig assoziiert mit Gefäßschäden: CKD, Albuminurie, Dyslipidämie, Hypertonie, Insulinresistenz, Alter.",
-    transfer:"Mexiko, Klinikdaten; ST1RE ist diabetes-spezifisches Modell, transferierbar auf europäische T1D-Kohorten mit ähnlicher Datenqualität."
+    title:"Pioglitazon: 15%-Reduktion von Herzinfarkten, aber Gewichtszunahme und Herzinsuffizienzrisiko",
+    sum:"Systematische Übersicht und Metaanalyse von 15 randomisierten Studien (6 Datensätze mit 10.215 Teilnehmenden) zu kardiovaskulären, metabolischen und hepatischen Endpunkten von Pioglitazon.",
+    result:"Metaanalyse zweier kardiovaskulärer Outcome-Studien (n=9.114): 15% Reduktion von Major Adverse Cardiovascular Events (MACE; RR 0,85, 95%-KI 0,74–0,98; I²=0%; GRADE: Niedrig). Pioglitazon verdoppelte die MASH-Remissionsrate (51% vs. 19%; p&lt;0,001; GRADE: Niedrig) und reduzierte Diabetes-Inzidenz in Hochrisikogruppen um 72% (GRADE: Moderat). Gewichtszunahme 2–5 kg (GRADE: Hoch) und erhöhte Herzinsuffizienz-Hospitalisierungen (GRADE: Moderat) bestätigt.",
+    transfer:"USA-Studien, aber metabolische und MASH-Effekte gelten universal; Kosteneffizienz für deutsches System relevant."
   },
   {
-    journal:"Diabetol Metab Syndr", year:"2026", pmid:"43133550",
-    author:"Wu Y et al.", pubdate:"13.09.2026",
+    journal:"Cardiovasc Diabetol", year:"2026", pmid:"43140167",
+    author:"Lyu YS et al.", pubdate:"16.09.2026",
     added:"04.12.2026",
-    title:"Gestationsdiabetes zeigt flaches statt steigendes GLP-1-Muster während oraler Glukosetoleranz",
-    sum:"Chinesische nested-case-control-Studie in schwangeren Frauen (N=154 mit GDM, N=154 mit normaler Glukosetoleranz): Vergleich von Plasmaglukose, Insulin und totalem GLP-1 (nüchtern, 1h, 2h nach 75-g-OGTT) sowie Assoziationen mit Metabolika und Schwangerschaftsergebnissen.",
-    result:"Absolute GLP-1-Konzentrationen und GLP-1-AUC unterschieden sich nicht zwischen GDM und NGT zu einzelnen Zeitpunkten. Zeit-by-GDM-Interaktion war signifikant (p=0,016): NGT zeigte aufwärts-GLP-1-Muster, GDM ein flaches Muster. GLP-1-AUC/Glukose-AUC und GLP-1-AUC/Insulin-AUC waren beide in GDM niedriger (adjustiert p&lt;0,001 jeweils). Keine GLP-1-Maße waren nach FDR-Korrektur unabhängig mit Schwangerschaftsergebnissen assoziiert; Autoren warnen vor Überinterpretation dieser Verhältnisse als validierte Sekretions- oder Inkretin-Funktion.",
-    transfer:"China (prospektives Screening während OGTT); GLP-1-Dynamik relevant, aber klinischer Nutzen für Gestationsdiabetes-Management in Deutschland unklar, da Test nicht Standard ist."
+    title:"SGLT2-Hemmer: Enavogliflozin reduziert Leptin stärker als Dapagliflozin",
+    sum:"Gepoolte Analyse zweier randomisierter Phase-III-Studien (n=427) zum Vergleich der Adipokineffekte von Enavogliflozin 0,3 mg versus Dapagliflozin 10 mg über 24 Wochen bei Typ-2-Diabetes.",
+    result:"Beide Substanzen reduzierten HbA1c ähnlich (−0,92% vs. −0,87%). Adiponektin stieg in beiden Gruppen ohne signifikanten Unterschied (1,61 vs. 1,26 mg/L). Leptin fiel unter Enavogliflozin stärker ab als unter Dapagliflozin (−2,08 vs. −1,09 µg/L; p=0,0113), und dieser Unterschied blieb nach Gewichtsadjustierung bestehen. Bei minimaler Gewichtsabnahme (&lt;3%) sank Leptin mit Enavogliflozin (−0,90 µg/L), stieg aber mit Dapagliflozin (1,71 µg/L; p=0,020).",
+    transfer:"Südkorea, aber Adipokineffekte sind substanzklassenübergreifend relevant für kardio-metabolische Risiken."
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2499,7 +2490,7 @@ const ZUL_DIGA = 1;
 
 // Beitraege aus dem MVF-Archiv zum Thema — taeglich von scripts/newsfeed.py
 // === NEWS-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const NEWS_STAND = "05.12.2026";
+const NEWS_STAND = "06.12.2026";
 const NEWS = [
   {titel:"DMP Rheumatoide Arthritis aktualisiert: Rheuma-Liga fordert Verträge", datum:"2026-12-03", url:"https://www.monitor-versorgungsforschung.de/news/dmp-rheumatoide-arthritis-aktualisiert-rheuma-liga-fordert-vertraege/"},
   {titel:"Gestationsdiabetes: DGGG und DDG aktualisieren S3-Leitlinie", datum:"2026-11-19", url:"https://www.monitor-versorgungsforschung.de/news/gestationsdiabetes-dggg-und-ddg-aktualisieren-s3-leitlinie/"},
