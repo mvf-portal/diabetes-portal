@@ -1,11 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- erzeugt von hub-scripts/studienseiten.py -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://diabetes.m-vf.de/</loc><lastmod>2026-12-06</lastmod></url>
-<url><loc>https://diabetes.m-vf.de/studie/</loc><lastmod>2026-12-06</lastmod></url>
+<url><loc>https://diabetes.m-vf.de/</loc><lastmod>2026-12-07</lastmod></url>
+<url><loc>https://diabetes.m-vf.de/studie/</loc><lastmod>2026-12-07</lastmod></url>
 <url><loc>https://diabetes.m-vf.de/neue-studien.html</loc></url>
 <url><loc>https://diabetes.m-vf.de/newsletter.html</loc></url>
 <url><loc>https://diabetes.m-vf.de/themen-quellen.html</loc></url>
+<url><loc>https://diabetes.m-vf.de/studie/43143258/</loc><lastmod>2026-12-07</lastmod></url>
+<url><loc>https://diabetes.m-vf.de/studie/43143257/</loc><lastmod>2026-12-07</lastmod></url>
+<url><loc>https://diabetes.m-vf.de/studie/43143256/</loc><lastmod>2026-12-07</lastmod></url>
+<url><loc>https://diabetes.m-vf.de/studie/43143253/</loc><lastmod>2026-12-07</lastmod></url>
+<url><loc>https://diabetes.m-vf.de/studie/43143252/</loc><lastmod>2026-12-07</lastmod></url>
+<url><loc>https://diabetes.m-vf.de/studie/43143251/</loc><lastmod>2026-12-07</lastmod></url>
+<url><loc>https://diabetes.m-vf.de/studie/43143250/</loc><lastmod>2026-12-07</lastmod></url>
 <url><loc>https://diabetes.m-vf.de/studie/43140340/</loc><lastmod>2026-12-06</lastmod></url>
 <url><loc>https://diabetes.m-vf.de/studie/43140167/</loc><lastmod>2026-12-06</lastmod></url>
 <url><loc>https://diabetes.m-vf.de/studie/43139667/</loc><lastmod>2026-12-06</lastmod></url>
