@@ -2410,71 +2410,62 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "7. Dez. 2026, 05:01 Uhr";
+const SNAP_DATE = "8. Dez. 2026, 05:01 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"Diabetes Res Clin Pract", year:"2026", pmid:"43143258",
-    author:"Streminsky L et al.", pubdate:"05.12.2026",
-    added:"05.12.2026",
-    title:"Autoimmune Diabetes unterschätzt: 14,8 % autoantikörperpositiv bei atypischer Präsentation",
-    sum:"Querschnittsanalyse von 1.198 erwachsenen Patienten mit atypischem Diabetes, die auf Autoantikörper gegen GAD, IA-2 und ZnT8 getestet wurden.",
-    result:"177 Teilnehmer (14,8 %) waren Autoantikörper-positiv, 50 % berichteten multiple vorherige Diabetes-Klassifikationen. Autoantikörper-positive Patienten zeigten höhere HbA1c (10,6 % vs. 8,7 %, p=0,005), höhere Glukosewerte bei Diagnose (21,1 vs. 16,7 mmol/L, p&lt;0,001), doppelte Odds für DKA bei Diagnose (OR 2,10, 95%-KI 1,39–3,12) und fast dreifach höhere Odds für Insulin-Initiierung innerhalb von 3 Jahren (OR 2,67, 95%-KI 1,93–3,74). Das Screening wird für diagnostische Unsicherheit, DKA und schwere Hyperglykämie empfohlen.",
-    transfer:"USA-Studie; Konsequenz für Deutschland: Autoimmun-Screening könnte in DMP und ambulanter Praxis bei diagnostischer Verwirrung als Leitlinienempfehlung verankert werden."
+    journal:"Diabetes Care", year:"2026", pmid:"43147780",
+    author:"Szczerbinski L et al.", pubdate:"07.12.2026",
+    added:"07.12.2026",
+    title:"Phänotypische Diabetes-Cluster zeigen unterschiedliche Stabilität unter Therapie",
+    sum:"Post-hoc-Analyse der GRADE-Studie untersuchte die Stabilität von fünf phänotypischen Diabetes-Subtypen über 3 Jahre und ihre Verschiebung unter unterschiedlichen Glukosesenkern.",
+    result:"Von 3.818 Teilnehmern verblieben 79,4% im Ausgangs-Cluster nach 3 Jahren, mit großer Variabilität zwischen Subtypen (MARD 88,1%, SIDD nur 20,2%). Liraglutid zeigte höchste SIDD-Übergänge zu milderen Phänotypen (92,3%). Glargine war mit mehr SIRD-zu-MOD-Übergängen assoziiert als Liraglutid (OR 3,28, p=0,044). Übergänge reflektierten erwartete Effekte: HbA1c-Verbesserung und β-Zellfunktion bei SIDD-Transition.",
+    transfer:"Nordamerikanische RCT-Daten; zeigt mechanistisches Verständnis für personalisierte Therapiestrategie."
   },
   {
-    journal:"Diabetes Res Clin Pract", year:"2026", pmid:"43143257",
-    author:"Tatar İ et al.", pubdate:"05.12.2026",
-    added:"05.12.2026",
-    title:"Diabetische Neuropathie bei Kindern häufig subklinisch: 38,3 % mit abnormalen Nervenleitungen",
-    sum:"Querschnittstudie mit 154 Kindern und Jugendlichen (6–18 Jahre) mit Typ-1-Diabetes, bei denen Nervenleitungsstudien, klinische Neurologie und sensorische Tests durchgeführt wurden.",
-    result:"Nervenleitungs-definierte DPN lag bei 38,3 % vor, darunter 20,1 % subklinisch. DPN war assoziiert mit höherem Alter, längerer Diabetesdauer, höherem HbA1c (p&lt;0,05), höherer Insulin-Tagesdosis und fortgeschrittenerer Pubertätsstadium. Symptom-basiertes Screening war wenig sensitiv. Niedrigere Vitamin-B12-Spiegel waren assoziiert; keine signifikanten Assoziationen mit DKA, Lipidprofil oder Nephropathie.",
-    transfer:"Türkische Klinik; übertragbar, da systematische neurologische Diagnostik für Früherkennung von DPN im Kindesalter relevant ist."
+    journal:"Diabetes Obes Metab", year:"2026", pmid:"43145613",
+    author:"Odgaard A et al.", pubdate:"06.12.2026",
+    added:"07.12.2026",
+    title:"Diabetes erhöht Herzinfarktrisiko unabhängig und besonders bei koronarer Erkrankung",
+    sum:"Kohortenstudie mit 167.774 Patienten in Dänemark, die eine Koronarangiographie erhielten, untersuchte das 15-Jahre-Myokardinfarkt-Risiko stratifiziert nach Diabetes und Koronarerkrankung.",
+    result:"Das 15-Jahres-Herzinfarktrisiko betrug 4,1% (ohne Diabetes/KHK), 5,8% (nur Diabetes), 14,5% (nur KHK) und 19,4% (beide Erkrankungen). Diabetes war unabhängig mit erhöhtem MI-Risiko verbunden (adjustierte HR 1,30 ohne KHK [95%-KI: 1,13–1,50] und 1,40 mit KHK [1,32–1,47]). Der absolute Risikounterschied war mit koexistenter KHK deutlich größer (4,9% vs. 1,7%).",
+    transfer:"Dänische Kohortenstudie mit vergleichbarem Gesundheitssystem; praxisrelevant für kardiovaskuläre Risikostratifizierung."
   },
   {
-    journal:"Diabetes Res Clin Pract", year:"2026", pmid:"43143256",
-    author:"Zhou X et al.", pubdate:"05.12.2026",
-    added:"05.12.2026",
-    title:"MASLD und Herzkreislauf-Risiko: BMI modifiziert Assoziation bei älteren Diabetikern",
-    sum:"Kohortenstudie mit 1.558 älteren Chinesen (≥65 Jahre) mit Typ-2-Diabetes und/oder MASLD (74,2 %), 4,14 Jahre Follow-up mit 147 kardiovaskulären Ereignissen.",
-    result:"MASLD war insgesamt nicht mit erhöhtem CVD-Risiko assoziiert (HR 1,28, 95%-KI 0,81–2,02, p=0,294), aber die Assoziation unterschied sich signifikant nach BMI (Interaktions-p=0,008). Bei BMI &lt;24 kg/m² war MASLD mit erhöhtem CVD-Risiko verbunden (HR 1,95, 95%-KI 1,09–3,49); bei BMI ≥24 kg/m² nicht (HR 0,66, 95%-KI 0,37–1,19). Risikostratifizierung sollte BMI berücksichtigen.",
-    transfer:"China, vergleichbare epidemiologische Fragen; Interaktionseffekt von MASLD und BMI auf CVD-Risiko ist international relevant."
+    journal:"Diabetes Obes Metab", year:"2026", pmid:"43145628",
+    author:"Hong G et al.", pubdate:"06.12.2026",
+    added:"07.12.2026",
+    title:"Nach akuter Pankreatitis erfolgt Diabetes-Screening selten – Versorgungslücke in den USA",
+    sum:"Populationsstudie in mehreren US-amerikanischen Versorgungsnetzwerken untersuchte die Häufigkeit von HbA1c-Screenings bei Patienten nach akuter Pankreatitis.",
+    result:"Die Mehrheit der Patienten erhielt kein HbA1c-Screening nach akuter Pankreatitis, trotz erhöhten Diabetes-Risikos nach diesem Sentinel-Ereignis. Konkrete Screening-Raten nicht im Abstract genannt, aber massive Unterversorgung dokumentiert.",
+    transfer:"USA-Studie; Versorgungsmängel sind dort strukturell, begrenzte Übertragbarkeit auf deutsches DMP."
   },
   {
-    journal:"Diabetes Res Clin Pract", year:"2026", pmid:"43143252",
-    author:"Jospe MR et al.", pubdate:"05.12.2026",
-    added:"05.12.2026",
-    title:"CGM und Verhaltenswechsel: Motivation als Schlüssel für Ernährungs- und Aktivitätsänderungen",
-    sum:"Querschnittstudie mit 112 US-amerikanischen CGM-Nutzern (Dexcom, Libre), die 26 Wirkmechanismen des Capability-Opportunity-Motivation-Behaviour-Modells bewerteten.",
-    result:"82,1 % berichteten Ernährungsänderung, 46,4 % Aktivitätssteigerung. Median 18 Wirkmechanismen wurden unterstützt, häufigsten: Wissen, Fähigkeiten, Verhaltenskonsequenzen. Echtzeitglukose und Graphiken wurden vielen Mechanismen zugeordnet. Jeder zusätzliche Mechanismus erhöhte die Odds für Ernährungsänderung (OR 1,27, 95%-KI 1,15–1,44) und Aktivitätssteigerung (OR 1,27, 95%-KI 1,16–1,43). Motivation machte innerhalb der COM-B-Domänen den stärksten Beitrag.",
-    transfer:"USA-Befragung; Mechanismen des Verhaltenschange durch CGM-Daten sind international anwendbar und können in Schulungen genutzt werden."
+    journal:"Diabetes Res Clin Pract", year:"2026", pmid:"43144722",
+    author:"Brosnahan J et al.", pubdate:"06.12.2026",
+    added:"06.12.2026",
+    title:"Postpartum-Screening nach Gestationsdiabetes bleibt suboptimal – 39% der Frauen gescreent",
+    sum:"Systematische Übersichtsarbeit mit Metaanalyse von 141 Studien (392.884 Teilnehmer aus 37 Ländern) bewertete die Häufigkeit postpartaler kardiometaboler Screenings nach Gestationsdiabetes.",
+    result:"Gepoolte Diabetes-Screening-Rate: 39% (95%-KI 36–42), abfallend von 48,6% in den ersten 12 Monaten auf 13,3% nach 5 Jahren. Screening verbesserte sich mit Entlassungsinformation (OR 6,04, 95%-KI 4,09–8,90) und Erinnerungen (OR 2,02, 1,40–2,92). Kardiovaskuläres Screening war selten (Blutdruck 72%, Lipide 27%). Keine Nierenfunktions-Daten vorhanden.",
+    transfer:"Globale Evidenz mit europäischen Studien; zeigt Implementierungslücke in der Langzeitversorgung."
   },
   {
-    journal:"Diabetes Res Clin Pract", year:"2026", pmid:"43143251",
-    author:"Malerbi FK et al.", pubdate:"05.12.2026",
+    journal:"Diabetologia", year:"2026", pmid:"43143529",
+    author:"Kusmartseva I et al.", pubdate:"05.12.2026",
     added:"05.12.2026",
-    title:"Mikrovaskuläre Komplikationen in Brasilien weit verbreitet: 29,5 % Retinopathie, 41,0 % Nephropathie",
-    sum:"Multizentrische Querschnittstudie mit 2.073 brasilianischen Diabetikern aus Primar- und Tertiärversorgung, Retinal-Imaging und Labortests.",
-    result:"Retinopathie-Prävalenz 29,5 %, vision-threatening DR 15,0 %, diabetische Nephropathie 41,0 %. Regional unterschiedlich verteilt (DR höher im Süden/Nordosten, VTDR im Norden/Nordosten, DKD im Süden/Südosten). DR und DKD assoziiert mit höherem HbA1c (8,8 % vs. 7,6 % bzw. 8,2 % vs. 7,8 %), längerer Diabetesdauer (15 vs. 8 Jahre bzw. 14 vs. 9 Jahre) und Hypertonie (p&lt;0,05). Regionale Disparitäten unterstreichen Screening- und Versorgungslücken.",
-    transfer:"Brasilien; Prävalenz-Daten zu Folgeerkrankungen auf Global-Health-Ebene, Screening-Unterschiede auch in Deutschland Handlungssignal."
+    title:"Typ-1-Diabetes: Bauchspeicheldrüse ist strukturell kleiner, besonders mit Krankheitsdauer",
+    sum:"Querschnittsstudie mit photogrammetrischen Analysen von Pankreasspenderorganen (mit und ohne Typ-1-Diabetes) untersuchte morphometrische Parameter und deren Beziehung zu Alter, Erkrankungsdauer und genetischem Risiko.",
+    result:"Bei Medianalter 16,7 Jahren waren alle Parameter bei Typ-1-Diabetes kleiner: Fläche −12,2 cm², Länge −1,9 cm, Nackbreite −0,6 cm, Schwanzbreite −0,4 cm, Gewicht −22,0 g. Unterschiede nahmen im Alter zu (Fläche und Gewicht 2,4–2,8-fach von Alter 10–30 Jahren). Erkrankungsdauer erklärte zusätzlich 11–21% der Varianz. Genetik machte &lt;4% aus; detektables C-Peptid assoziiert mit größerem Gewicht und Schwanzbreite.",
+    transfer:"USA-Organdonor-Registry; zeigt strukturelle Folgen des Typ-1-Diabetes als Erkenntnis zur Grundlage."
   },
   {
-    journal:"Diabetes Res Clin Pract", year:"2026", pmid:"43143250",
-    author:"Campbell K et al.", pubdate:"05.12.2026",
-    added:"05.12.2026",
-    title:"Intermittierendes Fasten überlegen: Time-restricted Eating bessert Time-in-Range mehr als Teilmahlzeitenersatz",
-    sum:"Randomisierte Crossover-Studie mit 31 Erwachsenen mit Typ-2-Diabetes (BMI ≥25 kg/m²), 2 Wochen neunstündiges Time-restricted Eating (TRE) vs. 2 Wochen Partial Diet Replacement (PDR), CGM-Endpunkte.",
-    result:"Time-in-tight-range (3,9–7,8 mmol/L) unterschied sich nicht signifikant (TRE vs. PDR: Differenz 4,5 Prozentpunkte, 95%-KI –0,5 bis 9,6). Time-in-range (3,9–10,0 mmol/L) war unter TRE um 5,0 Prozentpunkte höher (95%-KI 0,6–9,3), statistisch und klinisch signifikant. PDR reduzierte Energieaufnahme um 1.834 kJ/Tag mehr als TRE. TRE zeigte kurzzeitig bessere glykämische Kontrolle ohne spezialisierte Ernährungsschulung.",
-    transfer:"Neuseeland; Vergleichbare Versorgungsstrukturen, CGM-Daten übertragbar; unkomplizierte Methode für praktische Anwendung ohne Spezialist."
-  },
-  {
-    journal:"Diabetes Res Clin Pract", year:"2026", pmid:"43143253",
-    author:"Porto AD et al.", pubdate:"05.12.2026",
-    added:"05.12.2026",
-    title:"Europäische Diabetes-Registries fragmentiert: E-DIAL schlägt föderales Netzwerk mit Mindestdatensatz vor",
-    sum:"Positionspapier der E-DIAL Study Group, das vier etablierte europäische elektronische Gesundheitsdaten-Infrastrukturen (CPRD UK, SIDIAP Katalonien, AMD Annals Italien, Swedish NDR) vergleicht und ein europäisches föderales Netzwerk konzipiert.",
-    result:"66 Millionen Erwachsene mit Diabetes in Europäischer Region; Diabetes-Ausgaben 193 Mrd. USD 2024. Vier Infrastrukturen erfassen mehrere Millionen Menschen, unterscheiden sich aber in Datenquellen, Versorgungsort, Variablendefinitionen und Qualitätsindikatoren. Gemeinsame Mängel: fehlende Daten, unvollständige Erfassung außerhalb der Einrichtungen, begrenzte Lebensstil- und Patient-Reported-Outcomes-Daten. Alle berichten Lücke zwischen Leitlinienempfehlungen und tatsächlicher Versorgung. Ein föderales europäisches Netzwerk mit Mindestdatensatz, einheitlichem Datenmodell und harmonisierten Qualitätsindikatoren ist technisch und rechtlich machbar.",
-    transfer:"Deutsche, italienische, spanische, britische, schwedische Daten; föderales Modell mit deutschem Register könnte als Blaupause für europäisches Versorgungsmonitoring dienen."
+    journal:"Diabetes Obes Metab", year:"2026", pmid:"43121063",
+    author:"Xiang C et al.", pubdate:"01.12.2026",
+    added:"02.12.2026",
+    title:"Gallensäuren-Antwort auf Glukose bei Typ-2-Diabetes erhöht, normalisiert durch Insulinpumpe",
+    sum:"Vergleichende Studie bei Han-Chinesen mit neu diagnostiziertem Typ-2-Diabetes (n=68) und gesunden Kontrollen (n=18) sowie Nachuntersuchung nach 4 Wochen Insulinpumpentherapie untersuchte Gallensäure- und FGF19-Antworten im oralen Glukosetoleranztest.",
+    result:"Typ-2-Diabetes-Patienten zeigten exaggerierte Gallensäure-Faltverstärkungen und verstärkte FGF19-Antwort auf orale Glukose. Fasting-Gallensäuren unterschieden sich nicht. Totale Gallensäuren-AUC war positiv mit HOMA-IR assoziiert (p&lt;0,05 nach multivarianter Korrektur). Nach 4 Wochen Insulinpumpentherapie (n=21) waren Gallensäure- und FGF19-Antworten markant reduziert (p&lt;0,05).",
+    transfer:"Chinesische Kohortenstudie; Mechanismus des Metabolischen Effekts ist biologisch-universal."
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2485,7 +2476,7 @@ const RADAR_STAND = "07.12.2026";
 const RADAR_URL = "https://wissen.m-vf.de/ausschreibungen.html#diabetes";
 const RADAR_EIGENES = 14;
 const RADAR_ZUHAUSE = false;
-const RADAR_FRISTEN = [["2026-12-31"], ["2027-01-20"], ["2027-01-07", "2027-02-11"], [], [], [], [], [], ["2027-01-08"], [], ["2026-12-31"], ["2027-01-07", "2027-01-26", "2027-01-26", "2027-05-07"], ["2027-01-07", "2027-01-07", "2027-01-25", "2027-01-25", "2027-01-11", "2027-01-07", "2027-01-11", "2027-01-07"], [], [], [], [], ["2026-12-14", "2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08"], ["2027-01-26"], ["2027-01-20", "2027-01-11", "2027-01-08"]];
+const RADAR_FRISTEN = [["2026-12-31", "2027-01-07", "2027-05-07", "2027-01-07", "2027-01-26", "2027-01-26"], ["2027-01-20"], ["2027-01-07", "2027-02-11"], [], [], [], [], [], ["2027-01-08"], [], [], ["2026-12-31", "2027-01-07", "2027-01-26", "2027-01-26", "2027-05-07"], ["2027-01-07", "2027-01-07", "2027-01-25", "2027-01-25", "2027-01-11", "2027-01-11", "2027-01-07", "2027-01-07"], [], [], [], [], ["2026-12-14", "2027-01-07"], ["2027-01-26"], ["2027-01-20", "2027-01-11", "2027-01-08", "2027-01-08"]];
 // === RADAR-BLOCK-ENDE ===
 
 // === ZULASSUNG-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
@@ -2499,7 +2490,7 @@ const ZUL_DIGA = 1;
 
 // Beitraege aus dem MVF-Archiv zum Thema — taeglich von scripts/newsfeed.py
 // === NEWS-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const NEWS_STAND = "07.12.2026";
+const NEWS_STAND = "08.12.2026";
 const NEWS = [
   {titel:"DMP Rheumatoide Arthritis aktualisiert: Rheuma-Liga fordert Verträge", datum:"2026-12-03", url:"https://www.monitor-versorgungsforschung.de/news/dmp-rheumatoide-arthritis-aktualisiert-rheuma-liga-fordert-vertraege/"},
   {titel:"Gestationsdiabetes: DGGG und DDG aktualisieren S3-Leitlinie", datum:"2026-11-19", url:"https://www.monitor-versorgungsforschung.de/news/gestationsdiabetes-dggg-und-ddg-aktualisieren-s3-leitlinie/"},
