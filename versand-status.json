@@ -1,34 +1,34 @@
 {
  "hub": "Knowledge-Hub Diabetes",
  "domain": "diabetes.m-vf.de",
- "datum": "2026-12-10",
+ "datum": "2026-12-11",
  "stand": "terminiert",
- "titel": "MVF Diabetes-Newsletter 10.12.2026",
- "betreff": "Neueste Studien - Diabetes – 10. Dezember 2026",
+ "titel": "MVF Diabetes-Newsletter 11.12.2026",
+ "betreff": "Neueste Studien - Diabetes – 11. Dezember 2026",
  "anzahl": 6,
  "pmids": [
-  "43159525",
-  "43159104",
-  "43158065",
-  "43155943",
-  "43154402",
-  "43154401"
+  "43165823",
+  "43162358",
+  "43161838",
+  "43161123",
+  "43160442",
+  "43158886"
  ],
- "kampagne": "https://us6.admin.mailchimp.com/campaigns/edit?id=9100489",
- "termin_utc": "2026-12-10T09:00:00+00:00",
+ "kampagne": "https://us6.admin.mailchimp.com/campaigns/edit?id=9100511",
+ "termin_utc": "2026-12-11T09:00:00+00:00",
  "empfaenger": 3,
  "listengroesse": 5841,
  "beanstandungen": [],
  "aussortiert": [],
  "pool": {
   "geholt": 220,
-  "bekannt": 114,
+  "bekannt": 113,
   "pool": 50,
   "gewaehlt": 6,
   "neu": 6
  },
  "rubriken": {
-  "news": "1c36f7bb511b6c9f",
+  "news": "fd226c9edca8a7f9",
   "radar": "e513e635a40ad53a",
   "zulassungen": "dbe0e4211774741f"
  }
