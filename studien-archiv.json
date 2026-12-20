@@ -1,5 +1,114 @@
 [
  {
+  "pmid": "43206296",
+  "journal": "Diabetes Obes Metab",
+  "year": "2026",
+  "author": "Fan B et al.",
+  "pubdate": "17.12.2026",
+  "added": "17.12.2026",
+  "doi": "10.1111/dom.71667",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China, prospektive Registereinträge; Erkenntnisse relevant für Stratifizierung kardialer Risiken bei Typ 2",
+  "title": "Niedriger HOMA2-%B vorhersagbar für Herzinfarkt bei Typ-2-Diabetes",
+  "sum": "13-jährige Kohortenstudie an 3677 chinesischen Typ-2-Diabetes-Patienten zur Assoziation von Beta-Zell-Funktion (HOMA2-%B) mit kardiovaskulären Ereignissen.",
+  "result": "Patients mit dominanter Insulininsuffizienz (HOMA2-%B unter Median) hatten trotz niedrigerer Prävalenz von kardiometabolischen Risikofaktoren ein erhöhtes Risiko für kardiovaskuläre Ereignisse. Pro 1-Unit-Abfall in log2(HOMA2-%B) stieg das CVD-Risiko um Faktor 1,14 (95%-KI: 1,01–1,29); bei jungen Patienten mit Diabetes-Diagnose vor 40 Jahren war dieser Zusammenhang mit 1,82fach erhöhtem Mortalitätsrisiko (95%-KI: 1,30–2,54) noch deutlicher.",
+  "aufgenommen": "2026-12-20"
+ },
+ {
+  "pmid": "43206171",
+  "journal": "Diabetes Obes Metab",
+  "year": "2026",
+  "author": "Su H et al.",
+  "pubdate": "17.12.2026",
+  "added": "17.12.2026",
+  "doi": "10.1111/dom.71686",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China, 7993 Patienten mit Renal-Imaging; einfache Methode könnte SGLT2i-Response-Prognose in der Versorgung verbessern",
+  "title": "CGM-Algorithmus zur Vorhersage der renalen Glukoseschwelle für SGLT2-Inhibitoren",
+  "sum": "Entwicklung und Validierung eines integralen Verfahrens zur Schätzung der renalen Glukoseschwelle (RTG) aus kontinuierlichen Glukoseprofilen unter Verwendung von 7993 Typ-2-Patienten mit gemessener Glomerulumfiltration und 24-h-Uringlukose.",
+  "result": "Mediane RTG betrug 219,2 (190,0–251,0) mg/dL. Mittels eGFR berechnete RTG zeigte starke Korrelation mit gemessener GFR-Schätzung. Unter den Glukosemetrics zeigte Time Above Range >13,9 mmol/L (250 mg/dL) die beste Vorhersagekraft für RTG. Ein vereinfachtes Machine-Learning-Modell ermöglicht RTG-Schätzung aus CGM-Metriken ohne komplexe Renal-Imaging.",
+  "aufgenommen": "2026-12-20"
+ },
+ {
+  "pmid": "43192643",
+  "journal": "Diabetes Res Clin Pract",
+  "year": "2026",
+  "author": "Zhou H et al.",
+  "pubdate": "15.12.2026",
+  "added": "15.12.2026",
+  "doi": "10.1016/j.diabres.2026.113710",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China (CHARLS-Kohort); Trajektorienmethode und Index-Kombination zeigen Modellierungsprinzipien für deutsche Prävention",
+  "title": "CHG-Index stärkster Prädiktor für Herz-Nieren-Schlag-Multimorbidität",
+  "sum": "Longitudinale Analyse von 3620 chinesischen Erwachsenen ≥45 Jahren zur Vorhersage von kardiometaboler Multimorbidität (Diabetes + Herzerkrankung/Schlaganfall) durch 17 Insulinresistenz-Indizes über zwei Messpunkte (2011–2020).",
+  "result": "348 Patienten entwickelten Multimorbidität. Der Cholesterin-HDL-Glukose-Index (CHG) zeigte stärkste Trajektorienassoziation (HR 4,43; 95%-KI: 3,12–6,29) und höchste AUC-Werte (0,756–0,762 über alle Messungen). 17–18 % des indirekten Effekts wurde durch allostatic load (Stressmarker) vermittelt. CHG-Trajektorie erlaubt bessere Risikoschichtung als Baseline-Messung allein.",
+  "aufgenommen": "2026-12-20"
+ },
+ {
+  "pmid": "43192563",
+  "journal": "Lancet Diabetes Endocrinol",
+  "year": "2027",
+  "author": "Barroso I et al.",
+  "pubdate": "Jan. 2027",
+  "added": "15.12.2026",
+  "doi": "10.1016/S2213-8587(26)00285-8",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Internationale Kohorten; erhebliche Relevanz für deutsche Migranten-Medizin und globale Perspektive",
+  "title": "G6PD-Mangel verfälscht HbA1c-Diagnostik und gefährdet Patienten",
+  "sum": "Narrative Review zur diagnostischen Validität von HbA1c bei Glukose-6-Phosphat-Dehydrogenase-Mangel (häufig in Afrika, Mittelmeerraum, Asien) und Implikationen für Diabetes-Screening und Therapiekontrolle.",
+  "result": "HbA1c-Messung ist bei G6PD-Mangel unreliabel, da die verkürzter Erythrozytenlebensdauer nicht linear abläuft; falscher HbA1c führt zu Fehlklassifikation von Patienten, Unter- oder Übertherapie. Alternative Metriken (Fruktosamin, kontinuierliche Glukosemessung) sind notwendig. G6PD-Screening sollte vor Diabetes-Diagnose in Hochprävalenzregionen erfolgen.",
+  "aufgenommen": "2026-12-20"
+ },
+ {
+  "pmid": "43188279",
+  "journal": "Diabetol Metab Syndr",
+  "year": "2026",
+  "author": "Muzurović E et al.",
+  "pubdate": "24.09.2026",
+  "added": "15.12.2026",
+  "doi": "10.1186/s13098-026-02305-x",
+  "pubtype": [
+   "Journal Article",
+   "Review"
+  ],
+  "errata": [],
+  "transfer": "Europäische Autoren, vergleichbare Versorgungssysteme; mehrere Länder; Lücken bei Erstattung und Zugang identifiziert",
+  "title": "CGM, AID und Smart Pens verbessern Kontrolle und Therapietreue bei Typ-2-Diabetes",
+  "sum": "Narrative Review der Evidenz für Diabetes-Technologien (CGM, AID, Smart Pens, Apps) in der Typ-2-Diabetes-Versorgung von 2015 bis 2026, mit Schwerpunkt auf Efficacy, Acceptability und Real-World-Outcomes.",
+  "result": "CGM verbessert HbA1c und fördert Therapieintensivierung; AID zeigt größere Verbesserungen bei Glukosevariabilität und Time in Range. Smart Pens unterstützen Adhärenz durch Dosierungs-Tracking. Apps dienen Datenintegration und Fernbetreuung, aber Evidenz kurzfristig und klein. Kardiovaskuläre und Mortalitäts-Outcomes durch CGM angedeutet. CGM/AID-Effekte in Prävention und Adipositas schwach; fehlende Diagnostic-Schwellwerte und AI-Integration.",
+  "aufgenommen": "2026-12-20"
+ },
+ {
+  "pmid": "43150643",
+  "journal": "Diabetes Technol Ther",
+  "year": "2026",
+  "author": "Screven T et al.",
+  "pubdate": "07.12.2026",
+  "added": "08.12.2026",
+  "doi": "10.1177/15209156261510530",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "USA, Framework systemagnostisch anwendbar; Prinzipien übertragbar auf europäische AID-Systeme",
+  "title": "Sicherer Algorithmus-Update für Closed-Loop-Systeme validierbar",
+  "sum": "Entwicklung eines Frameworks zur Validierung von Softwareaktualisierungen in automatisierten Insulinabgabesystemen mittels klinischer Äquivalenzprüfung.",
+  "result": "Bei Transition der Trio-Implementierung von Javascript zu Swift erreichten beide Versionen vergleichbare Time in Range (84,9 % vs. 84,9 %) und Glycemia Risk Index (23,5 vs. 23,7); ≥99 % der Glukosewertpaare lagen in Parkes-Fehlergitter-Zonen A und B, klinische Äquivalenz wurde bestätigt. Das Framework ermöglicht systematische Bewertung von Bug-Fixes in Closed-Loop-Systemen, die den Nutzer einbeziehen.",
+  "aufgenommen": "2026-12-20"
+ },
+ {
   "pmid": "43208914",
   "journal": "Diabetes Technol Ther",
   "year": "2026",
