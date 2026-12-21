@@ -1,5 +1,114 @@
 [
  {
+  "pmid": "43216835",
+  "journal": "Prim Care Diabetes",
+  "year": "2026",
+  "author": "Zainudin SB et al.",
+  "pubdate": "19.12.2026",
+  "added": "19.12.2026",
+  "doi": "10.1016/j.pcd.2026.11.004",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Singapur: Vergleichbare urbane Ambulanzstruktur, aber kulturspezifisches Szenario; Übertragung auf deutsche Praxen erfordert Anpassung.",
+  "title": "Telemonitoring mit Schulung in der Ramadan-Versorgung: RCT zeigt bessere Selbstmanagement-Ergebnisse",
+  "sum": "Randomisierte Studie zum Effekt strukturierter Schulung, Medikamenten-Anpassung und webbasierter Glukose-Selbstmessung bei muslimischen Patienten mit Typ-2-Diabetes während des Ramadan-Fastens in Singapur.",
+  "result": "Bei 77 Teilnehmern (37 Intervention, 40 Kontrolle) fanden sich nach Intention-to-treat-Analyse erhöhte Hypoglykämie-Raten (29,73% vs. 10,0%; p=0,002), aber kein Unterschied in schweren Komplikationen oder Klinikbesuchen. Die Interventionsgruppe zeigte signifikant höhere körperliche Aktivität (MET-min/Woche) und mehr Patienten konsultierten Ärzte zu Fasteneignung. Die Studie bestätigt Machbarkeit, zeigt aber gemischte Effekte auf Blutzuckerkontrolle.",
+  "aufgenommen": "2026-12-21"
+ },
+ {
+  "pmid": "43216780",
+  "journal": "Diabetes Res Clin Pract",
+  "year": "2026",
+  "author": "Li F et al.",
+  "pubdate": "19.12.2026",
+  "added": "19.12.2026",
+  "doi": "10.1016/j.diabres.2026.113742",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China (ältere CKD-Patienten); Erkenntnisse zur eGFR-Wahl bei Diabetes relevant für europäische Nephrologen, aber Population-Spezifik beachten.",
+  "title": "Nierenfunktion-Schätzung bei älteren Diabetespatienten: Kombinierte Marker besser als Kreatinin allein",
+  "sum": "Vergleichende Analyse von 13 eGFR-Gleichungen an 2.015 älteren chinesischen Patienten (≥65 Jahre) mit CKD, stratifiziert nach Diabetes-Status, zur Bewertung der Genauigkeit der Nierenfunktionsschätzung.",
+  "result": "In CKD-Stadium G3 erzielten kombinierte Kreatinin-Cystatin-C-Gleichungen (BIS2, FAScr-cys) bessere Genauigkeit (P30) als reine Kreatinin-Gleichungen, unabhängig von Diabetes-Status. Bei Stadien G4-G5 zeigten alle Gleichungen limitierte Accuracy. ROC-Analysen: Kombinierte Gleichungen zeigten bessere Diskriminanz bei Nicht-Diabetikern, nicht aber bei Diabetikern.",
+  "aufgenommen": "2026-12-21"
+ },
+ {
+  "pmid": "43216779",
+  "journal": "Diabetes Res Clin Pract",
+  "year": "2026",
+  "author": "Mahmood A",
+  "pubdate": "19.12.2026",
+  "added": "19.12.2026",
+  "doi": "10.1016/j.diabres.2026.113743",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "USA (ökonomische Daten); Versorgungslücken-Modell übertragbar, Erhebungsinstrument von Interesse für deutsches Screening.",
+  "title": "Soziale Versorgungslücken und psychische Belastung bei Diabetespatienten: Dosis-Wirkungs-Effekt",
+  "sum": "Querschnittstudie mit gepoolten HINTS-Daten von 2.838 US-amerikanischen Erwachsenen mit Diabetes zur Assoziation zwischen unerfüllten sozialen Bedürfnissen (Lebensmittel-, Wohnsicherheit, Mobilität) und psychischer Belastung (Angststörung, Depression).",
+  "result": "Lebensmittelknappheit (Mahlzeiten auslassen) korrelierte mit höherer Angst (27,7% vs. 12,5%) und Depressionen (20,9% vs. 10,7%). Wohnungsinstabilität: Angst 28,8% vs. 13,3%. Kumulativer Effekt: Mit 3–4 unerfüllten Bedürfnissen stieg Angstprävalenz von 11,6% auf 28,0%, Depressionen von 9,7% auf 18,6%. Screening sozialer Bedürfnisse könnte psychische Belastung identifizieren.",
+  "aufgenommen": "2026-12-21"
+ },
+ {
+  "pmid": "43216143",
+  "journal": "Diabetes Metab Res Rev",
+  "year": "2027",
+  "author": "Zhang Y et al.",
+  "pubdate": "Jan. 2027",
+  "added": "19.12.2026",
+  "doi": "10.1002/dmrr.70260",
+  "pubtype": [
+   "Journal Article",
+   "Review"
+  ],
+  "errata": [],
+  "transfer": "Globale RCT-Daten; Sicherheitssignal für immunoncologische Praxis relevant, Erkennungskriterien für Deutschland anwendbar.",
+  "title": "Immun-Checkpoint-Inhibitoren erhöhen Diabetes-Risiko 9-fach: Metaanalyse mit Fallzahlen",
+  "sum": "Systematische Übersicht und Metaanalyse von 169 randomisierten Vergleichen mit 91.773 Teilnehmern zur Differenzierung von Hyperglykämie und immunvermitteltem Diabetes unter ICI-Therapie.",
+  "result": "ICI-assoziiertes Insulin-Mangel-Diabetes: OR 9,05 (95%-CI 5,09–17,87), entsprechend 7,21 zusätzliche Fälle pro 1.000 Patienten (95%-CI 5,45–9,11). Diabetische Ketoazidose: OR 9,12 (95%-CI 3,24–38,09). Allgemeine Hyperglykämie (alle Grade): RR 1,26 (95%-CI 1,07–1,48), Grad ≥3: RR 1,39 (95%-CI 1,07–1,79). Effekt robust, aber Magnitude modellabhängig.",
+  "aufgenommen": "2026-12-21"
+ },
+ {
+  "pmid": "43215063",
+  "journal": "J Diabetes Investig",
+  "year": "2026",
+  "author": "Ito H et al.",
+  "pubdate": "19.12.2026",
+  "added": "19.12.2026",
+  "doi": "10.1111/jdi.70527",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Japan (stationäre Strukturen); Partizipatives Modell in Deutschland in ambulanten/stationären DMP-Settings pilotierbar.",
+  "title": "Patientenbeteiligung an Diabeteskonferenzen: Zufriedenheit hoch, psychische Belastung bei 29 % der Teilnehmer",
+  "sum": "Mixed-Methods-Studie zur Machbarkeit und Akzeptanz von Patienten-Teilnahme an stationären multidisziplinären Diabeteskonferenzen in Japan: 93 Patienten von 113 besuchten Konferenzen (49,6 %), 93 (82,3 %) beantworteten Fragebogen.",
+  "result": "Mediane Zufriedenheit: 5 für Gesamteindruck, Erklärqualität und Weiterempfehlungsbereitschaft; Angst vor Konferenz: Median 3. Qualitative Analyse (408 freie Antworten): 10 Kategorien in 3 Themen – Gewinne (Erkenntniswert, Teamtransparenz, Verständnis der Erkrankung) bei 93 Patienten, psychische Belastung bei 29 Patienten, Verständnisschwierigkeiten. Shared Decision Making nicht erfasst.",
+  "aufgenommen": "2026-12-21"
+ },
+ {
+  "pmid": "43208908",
+  "journal": "Diabetes Technol Ther",
+  "year": "2026",
+  "author": "Waterman LA et al.",
+  "pubdate": "18.12.2026",
+  "added": "18.12.2026",
+  "doi": "10.1177/15209156261516622",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "USA (Pädiatrische Diabetesambulanzen); Effektivitätsdaten untersuchen Frage nach GLP-1-Rolle bei Typ-1-Adipositas, prospektive Trials ausstehend.",
+  "title": "GLP-1-Agonisten bei Typ-1-Diabetes im Jugendalter: Gewichtsreduktion signifikant, Effektivität bei früher Adipositas geringer",
+  "sum": "Retrospektive Vergleichskohorte von Jugendlichen und jungen Erwachsenen (AYAs) mit Typ-1-Diabetes unter GLP-1-Rezeptoragonisten (n=42) versus gematcht Kontrollen (n=42) zur Bewertung Glykämie und anthropometrischer Effekte sowie Einfluss des Zeitpunkts der Adipositas-Entwicklung.",
+  "result": "GLP-1-Therapie: signifikante Abnahmen absoluter Gewicht und BMI-Perzentilen nach 6 und 12 Monaten (p<0,001), HbA1c nach 6 Monaten gesenkt (p=0,023). Patienten mit Adipositas-Onset während/nach Pubertät zeigten bessere Verbesserungen bei Gewicht, BMI, Time in Range und Time Above Range als jene mit frühem Onset (p<0,05). Keine signifikanten Altersgruppen-Unterschiede (<18 vs. ≥18 Jahren).",
+  "aufgenommen": "2026-12-21"
+ },
+ {
   "pmid": "43206296",
   "journal": "Diabetes Obes Metab",
   "year": "2026",
