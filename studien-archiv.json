@@ -1,5 +1,114 @@
 [
  {
+  "pmid": "43222577",
+  "journal": "Diabetes Care",
+  "year": "2027",
+  "author": "Cleary E et al.",
+  "pubdate": "01.01.2027",
+  "added": "21.12.2026",
+  "doi": "10.2337/dci25-0095",
+  "pubtype": [
+   "Editorial",
+   "Comment"
+  ],
+  "errata": [],
+  "transfer": "USA; CGM-Nutzung in Schwangerschaft in Deutschland nicht DMP-Standard, aber evidenzbasiert",
+  "title": "CGM-Metriken bei Gestationsdiabetes: neue Erkenntnisse zu optimalen Blutglukose-Zielen",
+  "sum": "Kommentar zu einer Studie mit kontinuierlicher Glukosemessung bei Gestationsdiabetes zur Optimierung der Behandlungsziele.",
+  "result": "CGM-basierte Time in Range ermöglicht präzisere Zielwerte bei Gestationsdiabetes und könnte Mutter-Kind-Outcomes verbessern; Daten unterstützen individualisiertere Glukosekontrolle als bisher empfohlen.",
+  "aufgenommen": "2026-12-22"
+ },
+ {
+  "pmid": "43218597",
+  "journal": "Diabetol Metab Syndr",
+  "year": "2026",
+  "author": "Luo X et al.",
+  "pubdate": "30.09.2026",
+  "added": "20.12.2026",
+  "doi": "10.1186/s13098-026-02317-7",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China; Methode der Trajektorien-Analyse übertragbar, externe Validierung erforderlich",
+  "title": "Insulin-Resistenz-Muster vorhersagen Typ-2-Diabetes-Risiko in der Bevölkerung",
+  "sum": "Prospektive Kohortenstudie mit vier Messungen bei 2140 Erwachsenen ohne Diabetes über 6 Jahre zur Identifikation von eGDR-Trajektorien und deren Assoziation mit Neu-Diabetes.",
+  "result": "Drei eGDR-Trajektorien identifiziert: Persistiert niedrig (20,5%), hoch-stabil (69,2%), moderat U-förmig (10,3%). Hazard Ratio für Neu-Diabetes: 1,72 (95%-KI 1,21–2,44) bei persistiert niedriger gegenüber hoch-stabiler Trajektorie. Persistent niedrige Insulin-Sensitivität zeigt robuste Assoziation mit Diabetes-Inzidenz.",
+  "aufgenommen": "2026-12-22"
+ },
+ {
+  "pmid": "43217993",
+  "journal": "Diabetes Res Clin Pract",
+  "year": "2026",
+  "author": "Feng Z et al.",
+  "pubdate": "20.12.2026",
+  "added": "20.12.2026",
+  "doi": "10.1016/j.diabres.2026.113744",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China; fNIRS in Deutschland nicht routinemäßig; Befund warnt vor Hypoglykämie-Folgen auch bei erhaltener Kognition",
+  "title": "Wiederholte Hypoglykämien schädigen Hirnfunktion trotz normaler kognitiver Tests",
+  "sum": "Querschnittsstudie mit funktionaler Nahinfrarot-Spektroskopie bei 90 Patienten (30 mit wiederholten Hypoglykämien, 60 ohne) zur Früherkennung subklinischer Hirnfunktionsstörungen.",
+  "result": "Trotz gleicher MMSE- und MoCA-Scores zeigen Patienten mit wiederholten Hypoglykämien reduzierte Hämoglobin-Oxygenierung im präfrontalen Kortex (nominal p<0,05), besonders in frontaler Polarkortex und dorsolateralem präfrontalem Kortex. fNIRS erkennt frühe subklinische Hirnveränderungen.",
+  "aufgenommen": "2026-12-22"
+ },
+ {
+  "pmid": "43208992",
+  "journal": "J Diabetes Investig",
+  "year": "2026",
+  "author": "Yu G et al.",
+  "pubdate": "18.12.2026",
+  "added": "18.12.2026",
+  "doi": "10.1111/jdi.70521",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China; Methode übertragbar, kosteneffiziente Alternative zu MRT/CT wenn Ultraschall verfügbar",
+  "title": "Ultraschall-Nomogramm zur frühen Insulin-Resistenz-Erkennung bei Übergewicht",
+  "sum": "Entwicklung und interne/externe Validierung eines Nomogramms mit Ultraschall-Fettfraktionen der Leber und Pankreas zur Vorhersage von Insulin-Resistenz bei 203 Patienten mit BMI ≥24 kg/m².",
+  "result": "Hepatische Fettfraktion, Taillen-Hüft-Ratio, Triglyzeride und Nüchtern-Insulin identifiziert als unabhängige Risikofaktoren. ROC-AUC 0,947 (95%-KI 0,920–0,974) intern, 0,931 (95%-KI 0,886–0,977) extern. Modell zeigt ausgezeichnete Kalibrierung und klinischen Nettonutzen.",
+  "aufgenommen": "2026-12-22"
+ },
+ {
+  "pmid": "43206300",
+  "journal": "Diabetes Obes Metab",
+  "year": "2026",
+  "author": "Scaramuzza AE et al.",
+  "pubdate": "17.12.2026",
+  "added": "17.12.2026",
+  "doi": "10.1111/dom.71682",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Italien, vergleichbare Gesundheitssystemstruktur; relevant für DMP-Umsetzung in Deutschland",
+  "title": "Zentrale Unterschiede erklären regionale Unterschiede bei automatisierter Insulinabgabe in Italien",
+  "sum": "Retrospektive Analyse der Nutzung von Closed-Loop-Systemen bei pädiatrischen Patienten mit Typ-1-Diabetes in Italien zur Erklärung regionaler Unterschiede.",
+  "result": "Zentrumseffekte erklären den Großteil der geografischen Heterogenität in der Closed-Loop-Nutzung; Unterschiede zwischen Regionen sind primär durch unterschiedliche Verfügbarkeit und klinische Praktiken in einzelnen Zentren bedingt, nicht durch Patienten- oder Erkrankungsmerkmale.",
+  "aufgenommen": "2026-12-22"
+ },
+ {
+  "pmid": "43058313",
+  "journal": "Nat Rev Endocrinol",
+  "year": "2026",
+  "author": "Sloan G et al.",
+  "pubdate": "19.11.2026",
+  "added": "19.11.2026",
+  "doi": "10.1038/s41574-026-01338-6",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "GB/Deutschland, GLP-1-Effekt auf Neuropathie bislang nicht in Leitlinien oder DMP verankert",
+  "title": "GLP-1-Rezeptoragonisten bei diabetischer Polyneuropathie: Mechanismen und klinisches Potenzial",
+  "sum": "Narrative Review zur Evidenz für GLP-1-Rezeptoragonisten bei diabetischer Polyneuropathie, Analyse von Mechanismen und klinischen Ergebnissen.",
+  "result": "GLP-1-Rezeptoragonisten zeigen in präklinischen Modellen und kleinen klinischen Studien Reduktion von Neuropathie-Symptomen durch Verbesserung der Nervenperfusion, Reduktion von Inflammation und Oxidativem Stress. Mechanismen: Vaskuläre Funktion, neuronale Reparatur, Metabolische Entzündung. Größere randomisierte Studien erforderlich.",
+  "aufgenommen": "2026-12-22"
+ },
+ {
   "pmid": "43216835",
   "journal": "Prim Care Diabetes",
   "year": "2026",
