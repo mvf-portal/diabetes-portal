@@ -1,5 +1,114 @@
 [
  {
+  "pmid": "43226809",
+  "journal": "Diabetologia",
+  "year": "2026",
+  "author": "Trinks N et al.",
+  "pubdate": "22.12.2026",
+  "added": "22.12.2026",
+  "doi": "10.1007/s00125-026-06937-6",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Deutsches Diabetes-Zentrum, direkt auf deutsche DMP übertragbar.",
+  "title": "Körperkompositon bei Diabetes-Subtypen: Fettfreie Masse schwächt Adipositas-Effekt",
+  "sum": "Deutsche Kohortenstudie untersuchte bei 1124 Personen, ob altersgerecht normalisierte Fettmasse und fettfreie Masse die Unterschiede zwischen Diabetes-Subtypen besser erklären als BMI allein.",
+  "result": "Bei Typ-2-Diabetes zeigte sich eine Wechselwirkung: Höhere fettfreie Masse schwächte den ungünstigen Effekt der Fettmasse auf hepatische Lipideinlagerung und Insulinresistenz ab. Personen mit milder adipositasassoziierter Diabetes (MOD) hatten die niedrigsten Fettmassewerte (Median -0,77 SD), während solche mit milder altersassoziierter Diabetes (MARD) niedrigere fettfreie Masse aufwiesen (-0,05 SD vs. 0,83 bei MOD; p<0,001).",
+  "aufgenommen": "2026-12-23"
+ },
+ {
+  "pmid": "43226807",
+  "journal": "Diabetologia",
+  "year": "2026",
+  "author": "Toulis KA et al.",
+  "pubdate": "22.12.2026",
+  "added": "22.12.2026",
+  "doi": "10.1007/s00125-026-06932-x",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "UK-Daten (CPRD), ähnliches Versicherungssystem, Hämatokrit-Messung routinemäßig verfügbar.",
+  "title": "SGLT2-Inhibitoren: Hämatokrit-Anstieg schützt vor kardiovaskulären Ereignissen",
+  "sum": "Kohortenstudie in britischen Routinedaten verband Hämatokrit-Veränderungen nach SGLT2-Inhibitor-Beginn mit kardiovaskulären Ergebnissen über bis zu 10 Jahre.",
+  "result": "Nach SGLT2i-Therapiebeginn stieg der Hämatokrit median um 1,3 %. Patienten in der unteren Quartile (Hämatokrit-Rückgang <-0,05 %) hatten eine 17 % höhere adjustierte Quote für das Composite-Endpunkt (aOR 1,17; 95%-KI 1,05-1,31) als Referenzgruppe. In der oberen Quartile (≥2,8 %) war kein erhöhtes Risiko erkennbar (aOR 0,95; 95%-KI 0,85-1,07).",
+  "aufgenommen": "2026-12-23"
+ },
+ {
+  "pmid": "43226806",
+  "journal": "Diabetologia",
+  "year": "2026",
+  "author": "Lang A et al.",
+  "pubdate": "22.12.2026",
+  "added": "22.12.2026",
+  "doi": "10.1007/s00125-026-06951-8",
+  "pubtype": [
+   "Journal Article",
+   "Systematic Review"
+  ],
+  "errata": [],
+  "transfer": "Deutsche Leitlinie, Umweltfaktoren für deutsche DMP-Entwicklung relevant.",
+  "title": "Umweltfaktoren und Diabetes: Feinstaub und Hitze erhöhen Risiko, Bewegung mindert es",
+  "sum": "Deutsche Metaanalyse-Übersichtsarbeit erfasste 50 Artikel mit 142 Metaanalysen zu Auswirkungen von Klima, Luftqualität, Lärm und Lebensstiländerungen auf Diabetes-Risiko und -Kontrolle.",
+  "result": "Feinstaubkonzentration PM2,5 (10 µg/m³-Anstieg): erhöhtes Typ-2-Diabetes-Risiko (SRR 1,09; 95%-KI 1,02-1,17) und Gestationsdiabetes-Risiko (SRR 1,09; 95%-KI 1,05-1,14; moderate Evidenz). Straßenlärm (10 dB-Anstieg): Typ-2-Diabetes-Risiko +7 % (SRR 1,07; 95%-KI 1,05-1,09). Gehen (2 h/Woche): Typ-2-Diabetes-Inzidenz -8 % (SRR 0,92; 95%-KI 0,85-0,99), HbA1c-Reduktion -5,5 mmol/mol.",
+  "aufgenommen": "2026-12-23"
+ },
+ {
+  "pmid": "43223423",
+  "journal": "Diabetes Res Clin Pract",
+  "year": "2026",
+  "author": "Paulsrud C et al.",
+  "pubdate": "21.12.2026",
+  "added": "21.12.2026",
+  "doi": "10.1016/j.diabres.2026.113746",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Dänemark, vergleichbares europäisches Versicherungssystem, CGM-Daten übertragbar.",
+  "title": "Schlaf und Blutzucker bei Kindern: 7–9 Stunden nächtliche Dauer verbessert nächsten Tag",
+  "sum": "Dänische Beobachtungsstudie bei 62 Kindern mit Typ-1-Diabetes verband objektiv gemessene Schlafdauer (vereinfachte Polysomnographie) mit nächsttäglichen kontinuierlichen Glukose-Messergebnissen; 68 % nutzten automatisierte Insulinabgabe.",
+  "result": "Totale Schlafdauer zeigte nicht-lineare Assoziation mit Time in Range am Folgetag (globales p=0,002; p für Nicht-Linearität=0,029). Im Vergleich zu 6 h adjustiertes TIR: 7 h +2,1 Prozentpunkte (95%-KI 0,1-4,1), 8 h +6,3 (1,5-11,0), 9 h +9,7 (3,0-16,4). N3-Schlaf zeigte keine klare Assoziation (Schätzung -1,6 Prozentpunkte pro 30 min; 95%-KI -3,6 bis 0,4). Schlafdauer korrelierte mit Insulin-Pump-Managementverhalten.",
+  "aufgenommen": "2026-12-23"
+ },
+ {
+  "pmid": "43223420",
+  "journal": "Diabetes Res Clin Pract",
+  "year": "2026",
+  "author": "Olesen B et al.",
+  "pubdate": "21.12.2026",
+  "added": "21.12.2026",
+  "doi": "10.1016/j.diabres.2026.113749",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Deutsche Studie, direkt auf deutsche Versorgung und DMP-Optionen anwendbar.",
+  "title": "Typ-1-Diabetes-Prävention: Patienten bevorzugen Immuntherapie, aber Nebenwirkungen entscheidend",
+  "sum": "Deutsche Discrete-Choice-Experiment erfasste Präferenzen von 491 Personen (440 mit Typ-1-Diabetes, 31 Angehörige, 20 Fachpersonen) zwischen Immuntherapie zur Verzögerung von Typ-1-Diabetes und automatisierter Insulinabgabe nach Manifestation.",
+  "result": "Immuntherapie wurde in etwa 60 % der Entscheidungsaufgaben gewählt. Bei der Wahl zwischen zwei Immuntherapie-Optionen war die relative Gewichtung von Nebenwirkungen bei Personen mit Typ-1-Diabetes am höchsten (62,7 %), besonders bei solchen mit Kindern (70,7 % vs. 53,7 % ohne Kinder; p<0,001). Bei Vergleich Immuntherapie vs. automatisierter Insulinabgabe war die Verzögerungsdauer der wichtigste Faktor (43,9 %).",
+  "aufgenommen": "2026-12-23"
+ },
+ {
+  "pmid": "43197470",
+  "journal": "Diabetes Care",
+  "year": "2026",
+  "author": "Heinemann L et al.",
+  "pubdate": "16.12.2026",
+  "added": "16.12.2026",
+  "doi": "10.2337/dci26-0001",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Deutsche Fachgesellschaft, deutsche Hersteller und Versorgungskette, unmittelbar umsetzbar.",
+  "title": "Diabetestechnik-Abfall: Hersteller, Kliniker und Patienten müssen Recycling vorantreiben",
+  "sum": "Expertenpapier der Deutschen Diabetes-Gesellschaft zur Abfallbelastung durch Insulinpens, CGM-Systeme und automatisierte Insulinabgabe sowie Möglichkeiten zur Reduktion über Produktlebenszyklus.",
+  "result": "Diabetische Geräte erzeugen erhebliche Mengen Einwegmaterial, Verpackung und Elektronikschrott mit begrenzten Recycling-Optionen. Strategie-Optionen: Miniaturisierung, wiederverwendbare Komponenten, verlängerte Geräte-Nutzung, Digitalisierung von Betriebsanleitungen. Nachricht: Klinische Vorteile von Diabetestechnik müssen Priorität bleiben; Nachhaltigkeitsmaßnahmen sollten Zugang nicht beschränken.",
+  "aufgenommen": "2026-12-23"
+ },
+ {
   "pmid": "43222577",
   "journal": "Diabetes Care",
   "year": "2027",
