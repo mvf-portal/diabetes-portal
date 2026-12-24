@@ -1,5 +1,116 @@
 [
  {
+  "pmid": "43231376",
+  "journal": "Diabetes Ther",
+  "year": "2026",
+  "author": "Xie L et al.",
+  "pubdate": "23.12.2026",
+  "added": "23.12.2026",
+  "doi": "10.1007/s13300-026-01959-0",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "USA-Versorgung; Langzeitnierenschutz ist praxisverändernd, wenn MAKE-Reduktion sich in Nutzenbewertung abbildet",
+  "title": "Orales Semaglutid reduziert renale Ereignisse bei Typ-2-Diabetes und chronischer Nierenerkrankung",
+  "sum": "Real-World-Kohortenstudie (Komodo Healthcare Map, USA, 2017–2025) zu orales Semaglutid 14 mg versus vergleichbare orale Antidiabetika bei Typ-2-Diabetes und chronischer Nierenerkrankung (CKD) bezüglich MAKE (major adverse kidney events) und metabolischer Parameter.",
+  "result": "Bei Patienten mit eGFR >25 und <90 mL/min/1,73 m² war orales Semaglutid mit signifikant reduzierten MAKE-Ereignissen assoziiert (HR 0,56, 95% KI 0,48–0,65, p<0,001; modifiziert HR 0,59, 95% KI 0,51–0,70). Zusätzlich größere Reduktionen von HbA1c, Körpergewicht, systolischem Blutdruck und eGFR-Anstieg gegenüber Kontrollen. 31,7% erreichten maximale 14-mg-Dosis. Real-World-Evidence für nierenschützenden Effekt.",
+  "aufgenommen": "2026-12-24"
+ },
+ {
+  "pmid": "43226885",
+  "journal": "Endocrine",
+  "year": "2026",
+  "author": "Gupta R et al.",
+  "pubdate": "22.12.2026",
+  "added": "22.12.2026",
+  "doi": "10.1007/s12020-026-04915-x",
+  "pubtype": [
+   "Journal Article",
+   "Observational Study"
+  ],
+  "errata": [],
+  "transfer": "Indische Daten; Screening-Methoden-Vergleich ist international übertragbar für Versorgungsstandards",
+  "title": "Screening-Methoden für diabetische Neuropathie stimmen nur mäßig überein",
+  "sum": "Indische Querschnittsstudie bei 163 Diabetespatienten zu Übereinstimmung zwischen 10-g-Monofilament, Vibrationsschwellenmessung (VPT) und fehlenden Achillesreflexen (LOPS-Detektion).",
+  "result": "LOPS-Prävalenz: VPT 72,9%, 10-g-Monofilament 61,3%, fehlende Reflexe 57,7%. Moderate Übereinstimmung: PABAK Monofilament–VPT 0,54 (95% KI 0,40–0,66), Monofilament–Reflexe 0,42 (0,28–0,56), Reflexe–VPT 0,43 (0,27–0,58). Bei Patienten mit aktuellen Ulzera: VPT erkannte LOPS in 86,2%, Monofilament nur in 72,1%, Reflexe in 70,0%. Erhebliche Diskordanz rechtfertigt nicht-triviale Konsequenzen für Screening und Prognose.",
+  "aufgenommen": "2026-12-24"
+ },
+ {
+  "pmid": "43223421",
+  "journal": "Diabetes Res Clin Pract",
+  "year": "2026",
+  "author": "Maurya S et al.",
+  "pubdate": "21.12.2026",
+  "added": "21.12.2026",
+  "doi": "10.1016/j.diabres.2026.113747",
+  "pubtype": [
+   "Journal Article",
+   "Review"
+  ],
+  "errata": [],
+  "transfer": "Mechanismus-orientiertes Review; Übertragbarkeit für Infektionsprävention in der Diabetologie unklar",
+  "title": "Metabolische Umgestaltung des Urothels erklärt erhöhtes Harnwegsinfekt-Risiko bei Diabetes",
+  "sum": "Narrativer Review über Mechanismen erhöhter Harnwegsinfekt-Anfälligkeit bei Diabetes: Metabolische Remodellierung des Urothels, Schwächung der Epithelbarriere, Veränderungen der Urinzusammensetzung und UPEC-Adaptation.",
+  "result": "Diabetische Veränderungen (Glukose-Verfügbarkeit, Insulinwirkung, Gewebestoffwechsel, Entzündung) schwächen die Urothel-Abwehr und antimikrobielle Programme, während sie uropathogene E.-coli-Verhalten und Biofilm-Bildung fördern. Erhöhtes UTI-Risiko resultiert aus Kombination schwächerer Wirtsabwehr und veränderter Bakterienanpassung. Evidenz-Basis: klinische Studien und Experimentalmodelle mit mechanistischer Heterogenität je nach Diabetes-Kontext und Stamm.",
+  "aufgenommen": "2026-12-24"
+ },
+ {
+  "pmid": "43223418",
+  "journal": "Diabetes Res Clin Pract",
+  "year": "2026",
+  "author": "Suzuki H et al.",
+  "pubdate": "21.12.2026",
+  "added": "21.12.2026",
+  "doi": "10.1016/j.diabres.2026.113748",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "USA-Veteranensystem, Datenlage und Fußgeschwür-Management international comparable",
+  "title": "Bessere Glykämiekontrolle reduziert Amputationen bei diabetischem Fußgeschwür",
+  "sum": "Retrospektive Kohortenstudie bei US-Veteranen mit neuem diabetischem Fußgeschwür (DFU) zur Assoziation zwischen HbA1c-Spiegeln und Amputationen im 360-Tage-Follow-up.",
+  "result": "Bei 86.011 Veteranen mit neuem DFU traten Amputationen in 14,5% auf (4,6% major amputation). Im Vergleich zu HbA1c ≥8,0% waren beide HbA1c 7,0–7,9% (Major-Amputation OR 0,82, 95% KI 0,75–0,90) und <7,0% (OR 0,85, 95% KI 0,79–0,92) mit niedrigerem Amputationsrisiko assoziiert. Effekt ist klinisch bedeutsam; zeitvariante Analyse berücksichtigte konfundierende Effekte.",
+  "aufgenommen": "2026-12-24"
+ },
+ {
+  "pmid": "43223209",
+  "journal": "Lancet Diabetes Endocrinol",
+  "year": "2026",
+  "author": "Avogaro A et al.",
+  "pubdate": "21.12.2026",
+  "added": "21.12.2026",
+  "doi": "10.1016/S2213-8587(26)00299-8",
+  "pubtype": [
+   "Journal Article",
+   "Review"
+  ],
+  "errata": [],
+  "transfer": "Italienisches Autorenteam; übertragbar auf deutsches Versorgungssystem mit integrierter diabetologisch-kardiologischer Betreuung",
+  "title": "HFpEF bei Typ-2-Diabetes: Erkennung und Management in der diabetologischen Praxis",
+  "sum": "Review zu Herzinsuffizienz mit erhaltener Ejektionsfraktion (HFpEF) bei Typ-2-Diabetes als Manifestation einer kardio-renalen-metabolischen Störung mit Vorschlag eines klinischen Managementrahmens für diabetologische Ambulanzen.",
+  "result": "HFpEF bei Typ-2-Diabetes entsteht durch interagierende metabolische und kardiale Prozesse (chronische Hyperglykämie, Insulinresistenz, Entzündung, koronare Mikrogefäßdysfunktion, viszerale Adipositas, Nephropathie, MASLD, Dysbiose). Frühe Diagnose ist schwierig wegen Symptomüberschneidungen und Limitationen kardialer Biomarker. Der Review begründet phänotyp-gesteuerte, frühe Präventionsstrategien in der Diabetologie.",
+  "aufgenommen": "2026-12-24"
+ },
+ {
+  "pmid": "43165807",
+  "journal": "Diabetes",
+  "year": "2026",
+  "author": "Sjogaard MB et al.",
+  "pubdate": "10.12.2026",
+  "added": "10.12.2026",
+  "doi": "10.2337/db26-0396",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Dänemark, Steno Diabetes Center; Erkenntnisse für deutsches Verständnis diabetischer Neuropathie relevant",
+  "title": "Zirkuläre AGE-Marker sind keine Surrogate für lokale Gewebeschädigung bei Typ-1-Diabetes",
+  "sum": "Dänische Kohortenstudie zu AGE-verwandten Proteinmodifikationen (Advanced Glycation End Products) in Plasma und Epidermis-Keratinozyten bei Typ-1-Diabetes, diabetischer Polyneuropathie (DPN) und schmerzhafter DPN.",
+  "result": "Plasma-AGE-Marker waren mit DPN assoziiert (n=Kohortengröße nicht exakt angegeben). Epidermale AGE-Marker zeigten Fachspezifisches Lokalisierungsmuster und waren mit Typ-1-Diabetes, nicht aber mit DPN oder Schmerz assoziiert. Plasma- und Keratinozyten-Marker korrelierten nicht. Plasma-AGE-Marker spiegeln systemische Komplikationslast, epidermale Marker lokale metabolische Stressoren wider. Zirkulierende AGE-Biomarker sind keine validen Surrogate für Gewebe-AGE-Biologie.",
+  "aufgenommen": "2026-12-24"
+ },
+ {
   "pmid": "43226809",
   "journal": "Diabetologia",
   "year": "2026",
