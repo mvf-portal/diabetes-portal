@@ -1,5 +1,132 @@
 [
  {
+  "pmid": "43251558",
+  "journal": "Diabetes Technol Ther",
+  "year": "2026",
+  "author": "Gamarra E et al.",
+  "pubdate": "28.12.2026",
+  "added": "28.12.2026",
+  "doi": "10.1177/15209156261517464",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Schweizer Kliniksetting, aber Befund zur CGM-Einschränkung in Dialyse international gültig – bestätigt adjuvante, nicht unkontrollierte Nutzung.",
+  "title": "CGM unter Hämodialyse: FreeStyle Libre 3 und Dexcom G7 zeigen klinisch akzeptable Trends, aber reduzierte Punktgenauigkeit",
+  "sum": "Prospektive Vergleichsstudie von zwei kontinuierlichen Glukosemesssystemen (CGM) bei 18 Typ-2-Diabetes-Patienten unter chronischer Hämodialyse über einen Monat.",
+  "result": "MARD gegen Blutzuckerselbstmessung: FreeStyle Libre 3 14,0 %, Dexcom G7 14,4 %. Während Dialyse (Laborreferenz): 15,8 % bzw. 20,3 %. 99,3–99,4 % der Vergleiche lagen im klinisch akzeptablen Bereich (DTS-EG Zone A+B); jedoch 67,4–60,1 % bei Labormessung während Dialyse. FreeStyle Libre 3 tendierte zu Unterschätzung, Dexcom G7 zu Überschätzung. Dialyseparameter (Ultrafiltration, Hämatokrit) zeigten keine unabhängige Assoziation mit Messgenauigkeit.",
+  "aufgenommen": "2026-12-30"
+ },
+ {
+  "pmid": "43251553",
+  "journal": "Diabetes Technol Ther",
+  "year": "2026",
+  "author": "Hirsch IB et al.",
+  "pubdate": "28.12.2026",
+  "added": "28.12.2026",
+  "doi": "10.1177/15209156261516613",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "DCCT-Daten USA, aber Befund zur GMI-Äquivalenz international auf alle Versorgungssysteme übertragbar.",
+  "title": "Glucose Management Indicator und HbA1c gleich wirksam bei Prognose mikrovaskulärer Komplikationen",
+  "sum": "Retrospektive Analyse von 7-Punkt-Glukoseprofilen aus der Diabetes Control and Complications Trial (DCCT) zur Validierung des GMI als Alternative zu HbA1c bei Vorhersage von Retinopathie, Mikroalbuminurie und Neuropathie bei Typ-1-Diabetes.",
+  "result": "GMI aus kapillären Glukoseprofilen war signifikant assoziiert mit Retinopathie-Progression, Mikroalbuminurie und Neuropathie (alle p<0,0001). Hazard Ratios und Odds Ratios für GMI waren nahezu identisch mit HbA1c (p>0,5 für Unterschiede). GMI und HbA1c zeigten hohe Konkordanz; klinische Zielwerte können als austauschbar betrachtet werden.",
+  "aufgenommen": "2026-12-30"
+ },
+ {
+  "pmid": "43251537",
+  "journal": "Diabetes Technol Ther",
+  "year": "2026",
+  "author": "Vathenen R et al.",
+  "pubdate": "28.12.2026",
+  "added": "28.12.2026",
+  "doi": "10.1177/15209156261519129",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "UK und internationale Kohorten; Befund direkt anwendbar auf Hybrid-Closed-Loop-Systeme in Deutschland.",
+  "title": "Hypoglykämie-Risiko: Zeit unter Zielbereich stark assoziiert, auch 7 Tage vorher messbar",
+  "sum": "Gepoolte Analyse von sieben Studien mit 1.407 Typ-1-Diabetes-Patienten und CGM-Daten; Ziel war Identifikation von CGM-Metriken, die schwere Hypoglykämien vorhersagen.",
+  "result": "Time below range (TBR) <3,0 mmol/L (ganz-Studie): OR 1,61 [95%-KI 1,31–1,97]; TBR <3,9 mmol/L: OR 1,22 [1,12–1,34]. In 7-Tage-Analyse TBR <3,0 mmol/L: OR 1,40 [1,23–1,60]. Distanz unter 3,0 mmol/L assoziiert mit schwerem Hypoglykämie-Ereignis (OR 1,55 [1,29–1,87] in 7-Tage-Fenster). Variationskoeffizient (%CV) ebenfalls signifikant (OR 1,19 [1,11–1,27] ganz-Studie). Metriken sind zeitfensterunabhängig, könnten in Closed-Loop-Algorithmen integriert werden.",
+  "aufgenommen": "2026-12-30"
+ },
+ {
+  "pmid": "43251383",
+  "journal": "Prim Care Diabetes",
+  "year": "2026",
+  "author": "Karaglani E et al.",
+  "pubdate": "28.12.2026",
+  "added": "28.12.2026",
+  "doi": "10.1016/j.pcd.2026.12.007",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "EU-Länder mit vergleichbaren Primärversorgungssystemen, adaptives Design für Flächenumsetzung in Versorgungsnetze.",
+  "title": "Intersektorale digitale Intervention senkt Prädiabetes-Rate auf 40 % bei Hochrisiko-Screening",
+  "sum": "Screening von 16.332 Erwachsenen in Albanien, Bulgarien, Griechenland und Spanien mittels FINDRISC und zweistufigem Test zur Identifikation von Patienten mit intermediärer Hyperglykämie oder Typ-2-Diabetes für eine 24-monatige Intervention.",
+  "result": "31,5 % (5.145/16.332) waren Hochrisiko-Fälle; 40,4 % (1.049/2.599) mit zweistufigem Screening hatten intermediäre Hyperglykämie, 6,0 % (156/2.599) neu diagnostizierter Typ-2-Diabetes. Insgesamt 1.215 Erwachsene und 1.309 Kinder wurden in die Intervention aufgenommen. Das Programm erreichte diverse, unterrepräsentierte Populationen (10,2 % mit weniger als neun Schuljahren, 7,3 % Migranten).",
+  "aufgenommen": "2026-12-30"
+ },
+ {
+  "pmid": "43244146",
+  "journal": "Diabet Med",
+  "year": "2026",
+  "author": "Chan SM et al.",
+  "pubdate": "27.12.2026",
+  "added": "27.12.2026",
+  "doi": "10.1111/dme.70563",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Hongkong, Mittleres Einkommen; Mobile-Health-Ansatz übertragbar auf deutsche Versorgungsstrukturen für Risiko-Schwangere, aber Erstattung digitaler Chat-Dienste in DMP-Rahmen bisher ungeklärt.",
+  "title": "Chat-basierte Lebensstil-Intervention zur GDM-Prävention: Studienbeschreibung mit 944 Hochrisiko-Schwangeren in Hongkong",
+  "sum": "Pragmatische randomisierte Studie in vier öffentlichen Krankenhäusern in Hongkong; Vergleich von WhatsApp/WeChat-gestützter Pflege-geführter 3-Monats-Intervention mit üblicher Versorgung bei 944 ethnisch chinesischen Schwangeren unter 14 Wochen Gestationsalter mit ≥1 GDM-Risikofaktor (Alter ≥35 Jahre, BMI ≥25 kg/m², Familiengeschichte oder vorherige GDM).",
+  "result": "Primärer Endpunkt: GDM-Diagnose nach WHO-2013-Kriterien (75-g-OGTT). Die Studie ist Protokoll-Publikation; Ergebnisse ausstehend. Sekundäre Endpunkte folgen INSPIRED-Core-Outcome-Set.",
+  "aufgenommen": "2026-12-30"
+ },
+ {
+  "pmid": "43229240",
+  "journal": "Cardiovasc Diabetol",
+  "year": "2026",
+  "author": "Norambuena-González R et al.",
+  "pubdate": "05.10.2026",
+  "added": "22.12.2026",
+  "doi": "10.1186/s12933-026-03358-y",
+  "pubtype": [
+   "Journal Article",
+   "Review"
+  ],
+  "errata": [],
+  "transfer": "Chili, theoretischer Rahmen; Mechanistische Integrationsnicht auf DMPp direkt anwendbar, aber identifiziert gemeinsame upstream-Ziele für therapeutische Interventionen.",
+  "title": "Diabetische Kardiomyopathie: Fünf regulierte Zelltodesformen (Apoptose, Pyroptose, Ferroptose u.a.) bilden Netzwerk mit gemeinsamen Triggern",
+  "sum": "Narrative Übersichtsarbeit zu regulierten Zelltodbahnen (RCD) bei diabetischer Kardiomyopathie, Integration von Evidenz zu Apoptose, Pyroptose, Necroptose, Ferroptose, Cuproptose und PANoptosis mit gemeinsamen upstream-Mechanismen.",
+  "result": "Hyperglykämie, Lipotoxizität, AGE, mitochondriale Dysfunktion, ER-Stress, Inflammation, Eisenabhängige Lipidperoxidation und Metall-Dysbalance aktivieren sich überlappende Todesbahnwege. Mitochondriale ROS-Produktion, intrazellulare Kalzium-Imbalance, NLRP3-Inflammasom-Aktivierung und gestörte Mitochondrien-Qualitätskontrolle sind zentrale Hubs. RCD betrifft nicht nur Kardiomyozyten, sondern auch Endothelzellen, Fibroblasten und Immunzellen – verbunden mit Kapillaren-Rarefizierung, steriler Inflammation und Fibrose. Framework: frühe metabolische Verletzung → Mitochondrial-Apoptose; anhaltende Inflammation → Pyroptose/Necroptose; Redox-Lipid-Imbalance → Ferroptose.",
+  "aufgenommen": "2026-12-30"
+ },
+ {
+  "pmid": "43218485",
+  "journal": "Cardiovasc Diabetol",
+  "year": "2026",
+  "author": "Tsukamoto S et al.",
+  "pubdate": "22.09.2026",
+  "added": "20.12.2026",
+  "doi": "10.1186/s12933-026-03373-z",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Japan, klinische Nierenbiopsien; Befund zu phänotypischer Heterogenität diabetischer Nephropathie international gültig, aber Konfirmation in größeren Kohorten erforderlich.",
+  "title": "Low-proteinuric diabetische Nephropathie: Endothel- und Tubulus-Transkriptom-Veränderungen ohne klassische Glomerulosklerose",
+  "sum": "Single-Cell-RNA-Sequenzierung von Nierenbiopsien von drei Patienten mit diabetischer Nephropathie, schnellem Nierenfunktionsverlust (eGFR-Slope <-5 ml/min/1,73 m²/Jahr), aber niedriger Proteinurie (<0,15 g/g Kreatinin); Vergleich mit Normalgewebe und publizierten klassischen/proteinurischen DKD-Daten.",
+  "result": "35.352 Zellen analysiert: Endothelzellen zeigten verminderte Expression von Genen für Differenzierung, vaskuläre Integrität und Entwicklung, erhöhte NOX4 und ROS-Programme. Tubuläre Zellen: Segment-spezifisches Remodeling mit erhöhter CUBN/LRP2 (proximale Tubuli), reduzierter Natrium-abhängiger Transporter-Expression. Milde, heterogene Glomerular-Läsionen. Elektronenmikroskopie: fokale Endothel-Abnormitäten, aber erhaltene Podozyt-Fußfortsätze. Begrenzte Konkordanz mit klassischen proteinurischen DKD-Daten.",
+  "aufgenommen": "2026-12-30"
+ },
+ {
   "pmid": "43244315",
   "journal": "Diabet Med",
   "year": "2026",
