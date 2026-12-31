@@ -1,5 +1,113 @@
 [
  {
+  "pmid": "43254700",
+  "journal": "Diabetes Care",
+  "year": "2026",
+  "author": "Kubo A et al.",
+  "pubdate": "29.12.2026",
+  "added": "29.12.2026",
+  "doi": "10.2337/dca26-0086",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "USA-Daten, begrenzt auf Epidemiologie; Screening-Gaps aber strukturell relevant",
+  "title": "Typ-2-Diabetes bei jungen Erwachsenen: fünffach erhöhtes Risiko bei Hawaii-Pacific Islander",
+  "sum": "USA-Kohortenstudie (Kaiser Permanente Kalifornien, 2021–2024) verglich Diabetes-Inzidenz bei Jugendlichen und jungen Erwachsenen (10–30 Jahre) über ethnische und rassische Gruppen hinweg, mit Disaggregation von asiatisch-amerikanischen und Hawaii/Pacific Islander-Subgruppen.",
+  "result": "In 1,8 Millionen Versicherten: 9.859 neue Typ-2-Diabetes-Fälle, Inzidenzrate 1,19 pro 1.000 Personen/Jahr. Höchste Raten bei Native Hawaiian/Pacific Islander (2,23 pro 1.000) und Filipino (2,05 pro 1.000), ca. fünffach höher als bei Weißen (0,45 pro 1.000) und über Raten bei Schwarzen (1,40), Hispanischen (1,47) und Native American (1,47). Diese Gruppen wurden bislang oft aggregiert oder ausgeschlossen.",
+  "aufgenommen": "2026-12-31"
+ },
+ {
+  "pmid": "43253757",
+  "journal": "J Diabetes Complications",
+  "year": "2026",
+  "author": "Deniz D et al.",
+  "pubdate": "28.12.2026",
+  "added": "29.12.2026",
+  "doi": "10.1016/j.jdiacomp.2026.109470",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Türkisches Gesundheitssystem; Versorgungsgap transponierbar auf europäische Praxis",
+  "title": "SGLT2-Inhibitoren bei Hochrisiko-Patienten: Leitlinien-Praxis-Lücke in der Türkei",
+  "sum": "Türkische Multizenterstudie untersuchte, ob SGLT2-Inhibitoren entsprechend Leitlinienempfehlungen (2024 ADA) bei Hochrisiko-Patienten verschrieben werden.",
+  "result": "Von 2.205 Patienten mit Typ-2-Diabetes erhielten 44,1 % SGLT2-Inhibitoren. Die Verschreibungsquote unterschied sich nicht zwischen Patienten mit (44,4 %) und ohne (44,0 %) dokumentierter kardiorenal-indikation (p=0,827). Nach multivariater Analyse waren nur jüngeres Alter, männliches Geschlecht, höhere HbA1c-Werte und Dyslipidämie mit Verschreibung assoziiert, nicht aber Herzinsuffizienz oder chronische Nierenerkrankung. Dies deutet auf eine Lücke zwischen Leitlinienempfehlung und klinischer Praxis hin.",
+  "aufgenommen": "2026-12-31"
+ },
+ {
+  "pmid": "43240643",
+  "journal": "Diabetes Res Clin Pract",
+  "year": "2026",
+  "author": "Mahmoud F et al.",
+  "pubdate": "24.12.2026",
+  "added": "24.12.2026",
+  "doi": "10.1016/j.diabres.2026.113753",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Mittlerer Osten, strukturelle Versorgungsgaps auch in Deutschland erkennbar",
+  "title": "Diabetes-Therapietrends in Jordanien: Metformin dominiert, neuere Wirkstoffe unterrepräsentiert",
+  "sum": "Jordanische Multizenterstudie analysierte Verordnungsmuster und Verschreibungstraditionen bei Typ-2-Diabetes über 10 Jahre (2015–2025) an Ministerium-und Universitätskliniken mit 91.529 Patienten mittels Optimal Matching und Partitionierung um Medoide (PAM).",
+  "result": "1.812.524 Verordnungsereignisse, 44.402 unique Sequenzen. Metformin-basierte Therapien 73,2 % aller Ereignisse, neuere Wirkstoffe 4,3 %. Fünf krankenhaus-spezifische Cluster identifiziert: 3 im Ministerium (55,2 %, 26,9 %, 17,9 %), 2 in Universität (43,9 %, 56,1 %). Verschreibungs-charakteristika (erste/letzte Medikation) vorhersage-wichtiger als Demografie. Zwischen Ministerium und Universität unterschiedliche zeitliche Datenrepräsentation und Cluster-Homogenität, beide zeigen aber: Metformin-Dominanz, unzureichende moderne Mittel, Möglichkeiten zur Versorgungsoptimierung.",
+  "aufgenommen": "2026-12-31"
+ },
+ {
+  "pmid": "43225069",
+  "journal": "J Clin Endocrinol Metab",
+  "year": "2026",
+  "author": "Battarbee AN et al.",
+  "pubdate": "22.12.2026",
+  "added": "22.12.2026",
+  "doi": "10.1210/clinem/dgag513",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Systematische, internationale Best-Practice; übertragbar auf deutsches Versorgungssystem",
+  "title": "Typ-2-Diabetes in Schwangerschaft: insulin bleibt Standard, Metformin individualisieren",
+  "sum": "Narrative Übersichtsarbeit zum Management von Typ-2-Diabetes über die reproduktive Kontinuität hinweg – Präkonzeption, Schwangerschaft, Postpartum – mit praktischem Fallbeispiel und Adressierung zeitgenössischer Kontroversen.",
+  "result": "Präkonzeption: Gravidität, Glykämie-Optimierung, Komplikationen und Medikamenten-Eignung klären. In der Schwangerschaft: Insulin bleibt bevorzugtes Mittel, unterstützt durch häufige Glukosemessung, personalisierte Ernährung, Bewegung und Mutter/Fetus-Überwachung. Metformin-Einsatz individualisieren, da Langzeit-Fetal- und Langzeit-Effekte unsicher sind. Postpartum: rascher Insulin-Dosisabbau, Stillen, Verhütung, Gewichtsmanagement, Diabetes-Kontinuität. Neuere Glukose-Senker, CGM und Metformin-Nutzung in Schwangerschaft bleiben kontrovers.",
+  "aufgenommen": "2026-12-31"
+ },
+ {
+  "pmid": "43224576",
+  "journal": "Diabetes Obes Metab",
+  "year": "2026",
+  "author": "Nanayakkara N et al.",
+  "pubdate": "21.12.2026",
+  "added": "21.12.2026",
+  "doi": "10.1111/dom.71677",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Australische Klinikstudie; Closed-Loop-Technologie, Übertragung auf europäische DMPs fraglich",
+  "title": "Closed-Loop-System hält Glukose stabil bei Dauerlast ohne Vorankündigung bei Typ-1-Diabetes",
+  "sum": "Australische Interventionsstudie testete ein Oref1-basiertes Fully Closed-Loop Automated Insulin Delivery (AID) System bei unangekündigter prolongierter Belastung bei Erwachsenen mit Typ-1-Diabetes.",
+  "result": "Das FCL-AID-System erhielt glykämische Stabilität während unerwarteter dauerhafter Belastung. Messbare Zielparameter: Glukose-Zielbereich-Verweildauer, Hypoglykämie-Episoden und glykämische Variabilität wurden unter Bedingungen erhalten, die sonst zu Instabilität führen. Praktischer Vorteil: Patienten brauchten keine vorherige Ankündigung oder manuelle Anpassungen.",
+  "aufgenommen": "2026-12-31"
+ },
+ {
+  "pmid": "43200105",
+  "journal": "Diabetol Metab Syndr",
+  "year": "2026",
+  "author": "Chen KQ et al.",
+  "pubdate": "01.12.2026",
+  "added": "17.12.2026",
+  "doi": "10.1186/s13098-026-02372-0",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Fallanalyse, globale Daten; Sicherheitssignal für Praxis relevante Nebenwirkung",
+  "title": "Alpha-Liponsäure löst Insulin-Autoimmun-Syndrom aus: Gepoolte Fallanalyse von 66 Fällen",
+  "sum": "Gepoolte Analyse veröffentlichter Fallberichte zu Alpha-Liponsäure-induziertem Insulin-Autoimmun-Syndrom (IAS), einer seltenen, aber klinisch relevanten Nebenwirkung.",
+  "result": "66 Fälle analysiert: Mehrheit weiblich, mittleres bis höheres Alter, überwiegend aus Asien (Japan, China führend). Erkrankungsbeginn 1 Woche bis 1 Monat nach Einnahme, ca. 50 % mit Insulin-Spiegeln >1.000 µU/ml. Häufigste Symptome: Schwitzen, Palpitationen, Tremor. Wichtigste Intervention: Alpha-Liponsäure-Absetzen. Glukokortikoide am häufigsten eingesetzt. Prognose bei großer Mehrheit gut. Klinische Relevanz: seltene, aber erkennbare Nebenwirkung mit Hypoglykämie-Komplikationen.",
+  "aufgenommen": "2026-12-31"
+ },
+ {
   "pmid": "43251558",
   "journal": "Diabetes Technol Ther",
   "year": "2026",
