@@ -1,5 +1,113 @@
 [
  {
+  "pmid": "43263591",
+  "journal": "BMJ Open Diabetes Res Care",
+  "year": "2026",
+  "author": "Ding Y et al.",
+  "pubdate": "31.12.2026",
+  "added": "31.12.2026",
+  "doi": "10.1136/bmjdrc-2026-006223",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China, prospektive klinische Daten; Phänotypisierung prinzipiell auf deutsches Schwangerschafts-Screening übertragbar.",
+  "title": "Insulinresistenz-Phänotyp in der Schwangerschaft mit erhöhtem Risiko für Makrosomie und Kaiserschnitt assoziiert",
+  "sum": "Prospektive Kohortenstudie mit 2050 Schwangeren, bei der datengesteuerte metabolische Subtypen mittels Clusteranalyse definiert wurden, um ihre Verbindung zu Schwangerschaftsergebnissen zu prüfen.",
+  "result": "Ein Insulinresistenz-bezogener metabolischer Subtyp (IR-MetS, n=135) zeigte gegenüber dem insulinsensitiven Subtyp erhöhte Odds für Large-for-Gestational-Age-Geburten (OR 2,53; 95%-KI 1,52–4,22), Kaiserschnitte (OR 1,93; 1,22–3,05) und Neugeborenen-Intensivpflege-Aufnahmen (OR 2,21; 1,26–3,90). Nach Anpassung für prägravidales BMI wurde die LGA-Assoziation abgeschwächt (OR 1,42; 0,69–2,90), was auf Gewicht als wichtigen Vermittler hindeutet.",
+  "aufgenommen": "2027-01-02"
+ },
+ {
+  "pmid": "43223419",
+  "journal": "Diabetes Res Clin Pract",
+  "year": "2026",
+  "author": "Zeng Z et al.",
+  "pubdate": "21.12.2026",
+  "added": "21.12.2026",
+  "doi": "10.1016/j.diabres.2026.113751",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China, Zellmodelle und Tiermodelle; therapeutisches Potenzial für diabetisches Fußsyndrom noch nicht in klinischen Studien etabliert.",
+  "title": "SRSF2-Mangel in diabetischen Wunden mit gestörter Endothelfunktion und verminderter Angiogenese",
+  "sum": "Experimentelle Studie mit diabetischen Wundmodellen und HUVECs unter Hochglukose plus Lipopolysaccharid, die die Rolle von SRSF2 (Serine/Arginin-reiche Splicing-Faktor 2) in der Endothelzell-Dysfunktion und VEGFA-Regulation untersuchte.",
+  "result": "SRSF2-Depletion reproduzierte Defekte in Wundverschluss, Proliferation und Netzwerkbildung. SRSF2-Überexpression unter Hochglukose erhöhte VEGF-A165a-assoziierte RNA und reduzierte VEGF-A165b, was proangiogenetisch wirkte. Die in-vivo-Kausalität für Wundheilung bleibt zu beweisen.",
+  "aufgenommen": "2027-01-02"
+ },
+ {
+  "pmid": "43221837",
+  "journal": "J Clin Endocrinol Metab",
+  "year": "2026",
+  "author": "de Leeuw H et al.",
+  "pubdate": "21.12.2026",
+  "added": "21.12.2026",
+  "doi": "10.1210/clinem/dgag508",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Schwedische Grundlagenarbeit; estrogene Regulation der Insulinsensitivität relevant für Menopause-Diabetes-Risiko, aber noch kein Behandlungsziel etabliert.",
+  "title": "Aromatase im Fettgewebe postmenopausaler Frauen mit erhöhter Insulinresistenz verknüpft",
+  "sum": "Querschnittstudie mit 126 Frauen vor und nach der Menopause mit und ohne Adipositas oder Typ-2-Diabetes, die Aromatase-mRNA- und Proteinexpression in subkutanem Fettgewebe untersucht.",
+  "result": "Aromatase-mRNA war erhöht bei postmenopausalen vs. prämenopausalen Frauen mit ähnlichem BMI (p<0,05), bei Frauen mit Typ-2-Diabetes oder Adipositas (p<0,01 jeweils). Aromatase-mRNA korrelierte positiv mit HOMA-IR und Waist-to-Hip-Ratio (beide p<0,001). Die Kausalität für Entwicklung metabolischer Störungen bleibt ungeklärt.",
+  "aufgenommen": "2027-01-02"
+ },
+ {
+  "pmid": "43196477",
+  "journal": "J Diabetes Sci Technol",
+  "year": "2026",
+  "author": "Lhimsawat T et al.",
+  "pubdate": "16.12.2026",
+  "added": "16.12.2026",
+  "doi": "10.1177/19322968261508504",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Thailand, klinische CGM-Validierung; technische Sicherheit für asiatische Märkte gezeigt, europäische Zulassungsdaten separat erforderlich.",
+  "title": "LinX-Glukosesensor zeigt hohe Genauigkeit mit Spitzenwert am dritten Tag in Thailand-Kohorte",
+  "sum": "Retrospektive Analyse von 38 Personen mit Typ-1-Diabetes unter freien Lebensbedingungen mit dem 15-Tage-LinX-CGM-System, um Sensorgenauigkeit gegenüber kapillärer Blutzuckermessung zu bewerten.",
+  "result": "1453 Sensor-Blut-Glukose-Paare wurden analysiert. Mittlere absolute relative Abweichung 13,2±12,0% (Tag 1–2: 17,5%, Tag 3–15: 12,4%). Im Diabetes Technology Society Error Grid lagen 99,45% in Zonen A und B (77,49% Zone A, 21,96% Zone B). Übereinstimmung ±15%: 67,2%, ±20%: 77,8%, ±30%: 89,9%, ±40%: 96,9%. Mittlere Abweichung -5,3 mg/dL.",
+  "aufgenommen": "2027-01-02"
+ },
+ {
+  "pmid": "43196392",
+  "journal": "Diabetes Technol Ther",
+  "year": "2026",
+  "author": "Shah VN et al.",
+  "pubdate": "16.12.2026",
+  "added": "16.12.2026",
+  "doi": "10.1177/15209156261515792",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "USA, Real-World CareLink-Daten; Sensorinteroperabilität-Befund auf europäische Systeme mit angepasstem Algorithmus übertragbar.",
+  "title": "MiniMed-780G-System zeigt konsistente Glukosekontrolle über drei verschiedene CGM-Sensoren in Echtzeit",
+  "sum": "Real-World-Beobachtungsstudie mit Daten von >145.000 US-amerikanischen Nutzern des MiniMed-780G-Systems, die Interoperabilität des Closed-Loop-Algorithmus mit Guardian-4-, Simplera-Sync- und neuem Instinct-Sensor untersuchte.",
+  "result": "Zeit im Zielbereich (70–180 mg/dL) betrug für MM780G+Guardian-4 85,6% Automationszeit, für MM780G+Instinct 92,6%, für MM780G+Simplera 90,4%. Beim Wechsel von Guardian-4 zu Instinct war die Differenz in TIR 1,9% (95%-KI 1,8–1,9%) und in TBR (<70 mg/dL) 0,38% (0,37–0,39%), beide Äquivalenz-Kriterien erfüllt. Bei optimalen Einstellungen (Glukoseziel 100 mg/dL) war TIR signifikant höher (p<0,001).",
+  "aufgenommen": "2027-01-02"
+ },
+ {
+  "pmid": "43196226",
+  "journal": "J Diabetes Investig",
+  "year": "2026",
+  "author": "Ma H et al.",
+  "pubdate": "16.12.2026",
+  "added": "16.12.2026",
+  "doi": "10.1111/jdi.70506",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China, HUVECs und Patientenplasma; therapeutische Entwicklung noch in Grundlagenstadium.",
+  "title": "miR-1226-3p treibt Endothelzell-Dysfunktion in Typ-2-Diabetes über MAPK1/mTOR voran",
+  "sum": "Mechanistische Studie mit Plasma von Patienten mit Typ-2-diabetischer Nephropathie und Hochglukose-stimulierten Endothelzellen, die eine neue miRNA-MAPK1-mTOR-Achse in der Gefäßdysfunktion identifizierte.",
+  "result": "miR-1226-3p war in T2DN-Plasmen und Hochglukose-HUVECs erhöht. Inhibition von miR-1226-3p stellte Angiogenese, Migration und Barrierenintegrität wieder her. miR-1226-3p bindet direkt an MAPK1-mRNA 3'-UTR; MAPK1-Überexpression oder mTOR-Blockade hob die Effekte auf. Das Modell identifiziert miR-1226-3p als therapeutisches Ziel für diabetische Vaskulopathie.",
+  "aufgenommen": "2027-01-02"
+ },
+ {
   "pmid": "43262212",
   "journal": "Diabetes Technol Ther",
   "year": "2026",
